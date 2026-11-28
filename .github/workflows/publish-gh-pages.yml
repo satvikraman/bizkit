@@ -37,7 +37,7 @@ jobs:
 
       # 3️⃣ Create temporary folder for gh-pages
       - name: Create temporary folder for gh-pages
-        run: mkdir -p _ghpages_temp
+        run: mkdir -p _ghpages_temp _search_parts
 
       # 4️⃣ Render EN
       - name: Render Quarto Profile EN
@@ -48,7 +48,9 @@ jobs:
           to: html
 
       - name: Copy EN files to temp folder
-        run: cp -r docs/* _ghpages_temp/
+        run: |
+          cp -r docs/* _ghpages_temp/
+          cp docs/search.json _search_parts/en.json
 
       # 5️⃣ Render HI
       - name: Render Quarto Profile HI
@@ -59,7 +61,9 @@ jobs:
           to: html
 
       - name: Copy HI files to temp folder
-        run: cp -r docs/* _ghpages_temp/
+        run: |
+          cp -r docs/* _ghpages_temp/
+          cp docs/search.json _search_parts/hi.json
 
       # 6️⃣ Render KN
       - name: Render Quarto Profile KN
@@ -70,7 +74,9 @@ jobs:
           to: html
 
       - name: Copy KN files to temp folder
-        run: cp -r docs/* _ghpages_temp/
+        run: |
+          cp -r docs/* _ghpages_temp/
+          cp docs/search.json _search_parts/kn.json
 
       # 7️⃣ Render TA
       - name: Render Quarto Profile TA
@@ -81,7 +87,9 @@ jobs:
           to: html
 
       - name: Copy TA files to temp folder
-        run: cp -r docs/* _ghpages_temp/
+        run: |
+          cp -r docs/* _ghpages_temp/
+          cp docs/search.json _search_parts/ta.json
 
       # 8️⃣ Render TE
       - name: Render Quarto Profile TE
@@ -92,7 +100,9 @@ jobs:
           to: html
 
       - name: Copy TE files to temp folder
-        run: cp -r docs/* _ghpages_temp/
+        run: |
+          cp -r docs/* _ghpages_temp/
+          cp docs/search.json _search_parts/te.json
 
       # 9️⃣ Render DE
       - name: Render Quarto Profile DE
@@ -103,7 +113,9 @@ jobs:
           to: html
 
       - name: Copy DE files to temp folder
-        run: cp -r docs/* _ghpages_temp/
+        run: |
+          cp -r docs/* _ghpages_temp/
+          cp docs/search.json _search_parts/de.json
 
       # 🔟 Render DEF (default)
       - name: Render Quarto Profile DEF
@@ -114,7 +126,14 @@ jobs:
           to: html
 
       - name: Copy DEF files to temp folder
-        run: cp -r docs/* _ghpages_temp/
+        run: |
+          cp -r docs/* _ghpages_temp/
+          cp docs/search.json _search_parts/def.json
+
+      # Each profile render writes its own search.json, so the last copy would
+      # overwrite the rest. Merge every profile's search index into one file.
+      - name: Merge search indexes
+        run: jq -s 'add' _search_parts/*.json > _ghpages_temp/search.json
 
       - name: List contents of _ghpages_temp
         if: false
