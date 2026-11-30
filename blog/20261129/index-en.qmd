@@ -1,0 +1,48 @@
+---
+title: "The Promotion Bangladesh Said No To"
+date: 2026-11-29
+subtitle: '"One day our grandchildren will go to museums to see what poverty was like." — Muhammad Yunus'
+description: "Bangladesh now sells more clothes to America than China does, and its income has passed the UN's bar for poor countries twice over. So why did it ask the world to keep calling it one of the least developed countries?"
+image: "./title_20261129.png"
+twitter-card: {image: "./title_20261129.png"}
+open-graph: {image: "./title_20261129.png"}
+categories: ["Economy & Policy"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Introduction
+
+In the first three months of 2026, Bangladesh sold $2.04 billion worth of clothes to the United States. China sold $1.7 billion. A country that many people still picture as poor had beaten the world's factory in one of its oldest businesses.
+
+On 24 November 2026, Bangladesh was supposed to mark that rise in a more official way. It was due to leave the United Nations list of Least Developed Countries, a group the UN created in 1971 for countries facing the hardest development problems. Leaving the list is called graduation, and very few countries have managed it. Botswana, the Maldives and Bhutan are among the handful that have.
+
+Bangladesh did not graduate. Along with Nepal, which was due to leave on the same day, it asked for more time. At the end of October, the UN General Assembly agreed without a single objection, and both countries will now stay on the list until November 2029. The man chairing the Assembly that year was Khalilur Rahman, Bangladesh's own foreign minister. So why would a country that is clearly getting richer ask to keep the label of a poor one?
+
+# A Scholarship That Ends When Your Marks Improve
+
+To get onto the list, and to leave it, a country is measured on three things. One is income per person. Another is human assets, which covers health, nutrition and education. The third is how exposed the economy is to shocks such as floods or a sudden fall in exports. The UN's line for income is $1,306 per person. Bangladesh's income is $2,899, more than double that line.
+
+Being on the list is not only a label. It comes with benefits, and the most valuable one for Bangladesh is a European scheme called Everything But Arms. Under it, the European Union removes all tariffs and quotas on goods from the least developed countries, except weapons and ammunition. A T-shirt sewn in Dhaka enters Europe without any import tax at all.
+
+Now imagine a scholarship that pays your college fees as long as your marks stay below a certain level. The day your marks improve, the money stops. You did nothing wrong. You simply did better. But you are now worse off than a classmate whose marks did not improve, and the scholarship has quietly given you a reason not to try too hard.
+
+Economists call this a perverse incentive. A rule designed to help people who are struggling ends up punishing them for struggling less. When it happens to countries, it is sometimes called the graduation trap. The help is attached to being poor, so the reward for growing is to lose the help.
+
+# What a T-Shirt Tax Can Do
+
+For Bangladesh, the trap is mostly about clothes. Garments make up roughly 80 percent of the goods it sells abroad, and the European Union buys more than half of them. After graduation and a three-year transition, the tariff on Bangladeshi clothing entering Europe would rise from zero to about 12 percent.
+
+There are cheaper routes, but they are hard to reach. Europe's standard scheme for developing countries would bring the tariff down only to 9.6 percent. A better scheme, called GSP+, would keep it at zero. However, it has a rule that blocks any country whose exports in one category become too large a share of the total. Under new EU rules starting in January 2027, that limit is 37 percent. Bangladesh's share in clothing is estimated at around 50 percent. Its success is exactly what keeps it out.
+
+Think about a European clothing company placing a large order. If the same shirt costs 12 percent more to bring in from Bangladesh than from a country that still pays nothing, the order can move. Bangladesh estimates that losing its benefits could cost it more than $17.5 billion in exports every year. That money flows to factories, and through them to millions of workers.
+
+Bangladesh also had other reasons to wait. A mass uprising in 2024 brought a political transition, and its banks are struggling with bad loans. The government collects tax of only about 6.8 percent of its GDP, which leaves little money to help industries adjust.
+
+Nepal's situation is different. Remittances, the money Nepalis working abroad send home, are about a third of its GDP. More than two-thirds of its exports go to India, under a trade treaty that does not depend on the UN list. So Europe matters much less to Nepal. Still, government studies warned that jobs in its productive sectors could fall by as much as 35 percent after graduation without enough preparation.
+
+# Final Thoughts
+
+When the extension passed, Khalilur Rahman said it was "not a retreat, but an investment in lasting progress." Whether that is true depends on what Bangladesh does with the three extra years. Both countries already had extra preparation time once, Bangladesh because of the pandemic and Nepal after its 2015 earthquake. A delay buys time, but it does not change the rule that caused the problem.
+
+The same pattern appears far beyond trade. A family may hesitate to accept a pay rise that would cost it a ration card. A small business may avoid growing past the size at which a tax benefit ends. Whenever help depends on staying below a line, some people will decide that the line is worth staying below. The surprising part of the Bangladesh story is not that a country asked to stay "poor". It is that, given the rules, asking was the sensible thing to do.

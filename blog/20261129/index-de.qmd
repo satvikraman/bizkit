@@ -1,0 +1,48 @@
+---
+title: "Die Beförderung, die Bangladesch ablehnte"
+date: 2026-11-29
+subtitle: '"Eines Tages werden unsere Enkelkinder in Museen gehen, um zu sehen, wie Armut aussah." — Muhammad Yunus'
+description: "Bangladesch verkauft heute mehr Kleidung in die USA als China, und sein Einkommen liegt mehr als doppelt so hoch wie die UN-Grenze für arme Länder. Warum hat es die Welt dann gebeten, es weiterhin zu den am wenigsten entwickelten Ländern zu zählen?"
+image: "./title_20261129.png"
+twitter-card: {image: "./title_20261129.png"}
+open-graph: {image: "./title_20261129.png"}
+categories: ["Wirtschaft & Politik"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Einleitung
+
+In den ersten drei Monaten des Jahres 2026 verkaufte Bangladesch Kleidung im Wert von $2,04 Milliarden an die Vereinigten Staaten. China verkaufte für $1,7 Milliarden. Ein Land, das sich viele Menschen immer noch als arm vorstellen, hatte die Fabrik der Welt in einem ihrer ältesten Geschäfte geschlagen.
+
+Am 24. November 2026 sollte Bangladesch diesen Aufstieg auch offiziell besiegeln. Es sollte die Liste der am wenigsten entwickelten Länder der Vereinten Nationen verlassen. Die UN schufen diese Gruppe 1971 für Länder mit den schwierigsten Entwicklungsproblemen. Das Verlassen der Liste nennt man Graduierung, und nur sehr wenige Länder haben es geschafft. Botswana, die Malediven und Bhutan gehören zu dieser kleinen Gruppe.
+
+Bangladesch graduierte nicht. Zusammen mit Nepal, das am selben Tag die Liste verlassen sollte, bat es um mehr Zeit. Ende Oktober stimmte die UN-Generalversammlung ohne einen einzigen Einwand zu, und beide Länder bleiben nun bis November 2029 auf der Liste. Den Vorsitz der Versammlung hatte in diesem Jahr Khalilur Rahman, der Außenminister von Bangladesch selbst. Warum also sollte ein Land, das eindeutig reicher wird, darum bitten, das Etikett eines armen Landes zu behalten?
+
+# Ein Stipendium, das endet, wenn die Noten besser werden
+
+Um auf die Liste zu kommen und sie wieder zu verlassen, wird ein Land an drei Dingen gemessen. Das erste ist das Einkommen pro Person. Das zweite ist das Humanvermögen, also Gesundheit, Ernährung und Bildung. Das dritte ist, wie anfällig die Wirtschaft für Schocks wie Überschwemmungen oder einen plötzlichen Einbruch der Exporte ist. Die Einkommensgrenze der UN liegt bei $1.306 pro Person. Das Einkommen von Bangladesch beträgt $2.899, also mehr als das Doppelte.
+
+Auf der Liste zu stehen ist nicht nur ein Etikett. Es bringt Vorteile, und der wertvollste für Bangladesch ist ein europäisches Programm namens „Alles außer Waffen". Damit schafft die Europäische Union alle Zölle und Quoten für Waren aus den am wenigsten entwickelten Ländern ab, außer für Waffen und Munition. Ein T-Shirt, das in Dhaka genäht wurde, kommt ohne jede Einfuhrsteuer nach Europa.
+
+Stell dir nun ein Stipendium vor, das deine Studiengebühren bezahlt, solange deine Noten unter einer bestimmten Grenze bleiben. An dem Tag, an dem sich deine Noten verbessern, hört das Geld auf. Du hast nichts falsch gemacht. Du warst einfach besser. Aber jetzt geht es dir schlechter als einem Mitschüler, dessen Noten sich nicht verbessert haben, und das Stipendium hat dir still und leise einen Grund gegeben, dich nicht zu sehr anzustrengen.
+
+Ökonomen nennen das einen Fehlanreiz. Eine Regel, die Menschen helfen soll, denen es schwer fällt, bestraft sie am Ende dafür, dass es ihnen weniger schwer fällt. Wenn das Ländern passiert, spricht man manchmal von der Graduierungsfalle. Die Hilfe ist an Armut gebunden, also besteht die Belohnung für Wachstum darin, die Hilfe zu verlieren.
+
+# Was ein Zoll auf T-Shirts bewirken kann
+
+Für Bangladesch geht es bei dieser Falle vor allem um Kleidung. Bekleidung macht etwa 80 Prozent der Waren aus, die das Land ins Ausland verkauft, und die Europäische Union kauft mehr als die Hälfte davon. Nach der Graduierung und einer dreijährigen Übergangszeit würde der Zoll auf bangladeschische Kleidung in Europa von null auf etwa 12 Prozent steigen.
+
+Es gibt günstigere Wege, aber sie sind schwer zu erreichen. Das normale europäische Programm für Entwicklungsländer würde den Zoll nur auf 9,6 Prozent senken. Ein besseres Programm namens GSP+ würde ihn bei null halten. Es enthält jedoch eine Regel, die jedes Land ausschließt, dessen Exporte in einer Kategorie einen zu großen Anteil am Gesamten erreichen. Nach den neuen EU-Regeln, die im Januar 2027 beginnen, liegt diese Grenze bei 37 Prozent. Der Anteil von Bangladesch bei Kleidung wird auf rund 50 Prozent geschätzt. Gerade sein Erfolg hält es draußen.
+
+Denk an ein europäisches Bekleidungsunternehmen, das einen großen Auftrag vergibt. Wenn dasselbe Hemd aus Bangladesch 12 Prozent mehr kostet als aus einem Land, das immer noch nichts zahlt, kann der Auftrag woandershin gehen. Bangladesch schätzt, dass der Verlust seiner Vorteile jedes Jahr mehr als $17,5 Milliarden an Exporten kosten könnte. Dieses Geld fließt an Fabriken und über sie an Millionen von Arbeiterinnen und Arbeitern.
+
+Bangladesch hatte auch andere Gründe zu warten. Ein Massenaufstand im Jahr 2024 führte zu einem politischen Übergang, und seine Banken kämpfen mit faulen Krediten. Die Regierung nimmt Steuern von nur etwa 6,8 Prozent ihres BIP ein, was wenig Geld übrig lässt, um Industrien bei der Anpassung zu helfen.
+
+Die Lage Nepals ist anders. Rücküberweisungen, also das Geld, das im Ausland arbeitende Nepalesen nach Hause schicken, machen etwa ein Drittel seines BIP aus. Mehr als zwei Drittel seiner Exporte gehen nach Indien, und zwar im Rahmen eines Handelsvertrags, der nicht von der UN-Liste abhängt. Europa spielt für Nepal also eine viel kleinere Rolle. Dennoch warnten Studien der Regierung, dass die Beschäftigung in seinen produktiven Sektoren nach der Graduierung ohne ausreichende Vorbereitung um bis zu 35 Prozent sinken könnte.
+
+# Schlussgedanken
+
+Als die Verlängerung beschlossen wurde, sagte Khalilur Rahman, sie sei „kein Rückzug, sondern eine Investition in dauerhaften Fortschritt". Ob das stimmt, hängt davon ab, was Bangladesch mit den drei zusätzlichen Jahren macht. Beide Länder hatten schon einmal zusätzliche Vorbereitungszeit bekommen, Bangladesch wegen der Pandemie und Nepal nach seinem Erdbeben von 2015. Ein Aufschub verschafft Zeit, aber er ändert nicht die Regel, die das Problem verursacht hat.
+
+Dasselbe Muster gibt es weit über den Handel hinaus. Eine Familie zögert vielleicht, eine Gehaltserhöhung anzunehmen, durch die sie ihre Lebensmittelkarte verlieren würde. Ein kleines Unternehmen vermeidet es vielleicht, über die Größe hinauszuwachsen, ab der ein Steuervorteil endet. Immer wenn Hilfe davon abhängt, unter einer Grenze zu bleiben, werden manche Menschen entscheiden, dass es sich lohnt, unter dieser Grenze zu bleiben. Das Überraschende an der Geschichte von Bangladesch ist nicht, dass ein Land darum bat, „arm" zu bleiben. Es ist, dass diese Bitte nach den geltenden Regeln das Vernünftigste war.
