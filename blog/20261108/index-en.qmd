@@ -1,0 +1,44 @@
+---
+title: "When Will My Ex Come Back?"
+date: 2026-11-08
+subtitle: '"It was more like a dependency on certainty." — A 23-year-old AstroTalk user'
+description: "An app where people pay by the minute to talk to astrologers is now worth a billion dollars. The money says less about the stars than about a strange kind of product, one you cannot check even after you have paid for it."
+image: "./title_20261108.png"
+twitter-card: {image: "./title_20261108.png"}
+open-graph: {image: "./title_20261108.png"}
+categories: ["Corporate Actions"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Introduction
+
+In April 2025, a 25-year-old management student was nearing the end of her degree. It was placement season, her classmates were getting job offers, and she kept checking an empty inbox. After ads for AstroTalk kept appearing on her phone, she installed the app and asked an astrologer whether she would get a job soon. He told her that Mercury would support her in about four months. She is not sure the prediction came true, but she said it calmed her down and gave her something to hold on to for a few days.
+
+Millions of young Indians are asking similar questions. AstroTalk, which started in 2017, has about 7 crore users, and around 84% of them are under 35. The question asked most often on the app is "When will my ex come back?" Nearly 65% of its revenue comes from people asking about marriage. In FY26, the company earned ₹1,823 crore, up from ₹283 crore three years earlier.
+
+This year AstroTalk also became a unicorn, a startup valued at a billion dollars. It raised very little outside money. The billion-dollar value came from an ESOP buyback, where the company bought shares back from its own employees at a price that valued the whole company at a billion dollars. So here is a business that sells advice nobody can test, sometimes at up to ₹250 a minute, and it makes more money every year. How does that work?
+
+# A Product You Cannot Check
+
+Before buying a pair of sneakers, you can try them on. That is easy to judge. A new restaurant is harder, but after one meal you know whether the food was good. Now think about a car mechanic who says your brakes needed a new part. You paid, the car runs, but you still do not know whether that part was really needed.
+
+Economists call this last kind of product a credence good. You cannot judge its quality before you buy it, and often not even afterwards. You have to trust the seller. Doctors, lawyers and repair workers all sell credence goods to some degree. The seller knows much more than the buyer, and economists call that gap information asymmetry.
+
+An astrology reading is an extreme case. If the prediction comes true, it is hard to say whether the reading caused anything. If it does not come true, there is usually an explanation, such as a difficult planetary position or a remedy that was not followed. Whether you believe in astrology or not, there is no simple test a customer can run. With sneakers you pay for the shoe. With a credence good, you pay for trust and for how the conversation made you feel.
+
+Psychology adds another layer. In 1948, a psychologist named Bertram Forer gave 39 students a personality test. A week later, each student received what was supposed to be a personal description. Every student got the same text, which Forer had put together from a newsstand astrology book. It included lines such as "You have a great need for other people to like and admire you." On average, the students rated it above 4 out of 5 for accuracy. This became known as the Barnum effect. People see themselves in general statements that could fit almost anyone. It does not mean that every reading is fake. It means that a reading feeling accurate is not proof that it is.
+
+# How the Clock Keeps Running
+
+When quality cannot be checked, the business has to earn trust in other ways, and AstroTalk's design does this step by step. A first chat of about two minutes is free. You start to feel that maybe they know something you do not. After that, the chat runs on a timer paid from a wallet inside the app. You add money, you start chatting, and the clock begins. When the balance runs out, the chat stops unless you recharge immediately.
+
+This is a freemium funnel. The free minutes cost the company very little and get people through the door. Many users add just a few hundred rupees at a time, and one of them said the app makes it very easy to keep going. The average order on AstroTalk is about ₹210, and repeat users of these apps spend about three times as much each month. Popular astrologers charge more per minute, and users can sort them by price and rating. A rating is one of the few signals available, but it measures how satisfied people felt, not whether the advice was right.
+
+The company also sells gemstones, crystals and other products, and that store earned ₹166 crore in FY26. International customers, who can be charged more, grew from 20% of revenue to 37% in one year. When the buyer cannot judge quality, the seller has power, which is why rules matter. SEBI has fined and banned people who gave stock tips based on astrology. India has no law written specifically for astrology apps, but advertising rules still apply. The advertising regulator ASCI says apps must not promise guaranteed results and must back up any claims with data.
+
+# Final Thoughts
+
+Go back to the student waiting for a job offer. She could not tell whether the astrologer was right, and she probably never will. What she could judge was how she felt after the chat. In a country with about 0.75 psychiatrists for every 100,000 people, a calm voice on a phone at midnight is something many anxious young people will pay for.
+
+That is the real lesson of AstroTalk. When people cannot measure the quality of what they buy, they end up paying for something else, such as comfort, attention or a feeling of certainty. The same problem appears with doctors, tutors, financial advisers and mechanics. Whenever you pay for advice, it is worth asking whether you could ever check if it was right. If you cannot, think about who you are trusting, and why.

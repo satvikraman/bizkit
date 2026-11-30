@@ -1,0 +1,44 @@
+---
+title: "Wann kommt mein Ex zurück?"
+date: 2026-11-08
+subtitle: '"Es war eher eine Abhängigkeit von Gewissheit." — Eine 23-jährige AstroTalk-Nutzerin'
+description: "Eine App, in der Menschen pro Minute bezahlen, um mit Astrologen zu sprechen, ist jetzt eine Milliarde Dollar wert. Das Geld sagt weniger über die Sterne aus als über eine seltsame Art von Produkt, eines, das man nicht einmal prüfen kann, nachdem man dafür bezahlt hat."
+image: "./title_20261108.png"
+twitter-card: {image: "./title_20261108.png"}
+open-graph: {image: "./title_20261108.png"}
+categories: ["Unternehmensentscheidungen"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Einleitung
+
+Im April 2025 stand eine 25-jährige Managementstudentin kurz vor dem Ende ihres Studiums. Es war die Zeit der Stellenvergabe, ihre Kommilitonen bekamen Jobangebote, und sie schaute immer wieder in ein leeres Postfach. Nachdem auf ihrem Handy ständig Werbung für AstroTalk erschien, installierte sie die App und fragte einen Astrologen, ob sie bald einen Job bekommen würde. Er sagte ihr, dass Merkur ihr in etwa vier Monaten helfen würde. Sie ist nicht sicher, ob die Vorhersage eingetroffen ist, aber sie sagte, es habe sie beruhigt und ihr für ein paar Tage etwas gegeben, woran sie sich festhalten konnte.
+
+Millionen junger Inder stellen ähnliche Fragen. AstroTalk, gegründet 2017, hat etwa 7 crore Nutzer, und rund 84 Prozent von ihnen sind jünger als 35. Die Frage, die in der App am häufigsten gestellt wird, lautet „Wann kommt mein Ex zurück?“ Fast 65 Prozent des Umsatzes stammen von Menschen, die nach der Ehe fragen. Im FY26 verdiente das Unternehmen ₹1.823 crore, nach ₹283 crore drei Jahre zuvor.
+
+In diesem Jahr wurde AstroTalk außerdem zu einem Einhorn, also einem Start-up, das mit einer Milliarde Dollar bewertet wird. Es hat sehr wenig Geld von außen aufgenommen. Der Wert von einer Milliarde Dollar entstand durch einen ESOP-Rückkauf, bei dem das Unternehmen Aktien von seinen eigenen Mitarbeitern zu einem Preis zurückkaufte, der das ganze Unternehmen mit einer Milliarde Dollar bewertete. Hier ist also ein Geschäft, das Ratschläge verkauft, die niemand prüfen kann, manchmal für bis zu ₹250 pro Minute, und es verdient jedes Jahr mehr Geld. Wie funktioniert das?
+
+# Ein Produkt, das man nicht prüfen kann
+
+Bevor du ein Paar Turnschuhe kaufst, kannst du sie anprobieren. Das ist leicht zu beurteilen. Ein neues Restaurant ist schwieriger, aber nach einer Mahlzeit weißt du, ob das Essen gut war. Denk jetzt an einen Automechaniker, der sagt, deine Bremsen hätten ein neues Teil gebraucht. Du hast bezahlt, das Auto fährt, aber du weißt immer noch nicht, ob dieses Teil wirklich nötig war.
+
+Ökonomen nennen diese letzte Art von Produkt ein Vertrauensgut. Man kann seine Qualität nicht vor dem Kauf beurteilen und oft nicht einmal danach. Man muss dem Verkäufer vertrauen. Ärzte, Anwälte und Handwerker verkaufen alle in gewissem Maß Vertrauensgüter. Der Verkäufer weiß viel mehr als der Käufer, und Ökonomen nennen diese Lücke Informationsasymmetrie.
+
+Eine astrologische Deutung ist ein extremer Fall. Wenn die Vorhersage eintrifft, ist schwer zu sagen, ob die Deutung irgendetwas bewirkt hat. Wenn sie nicht eintrifft, gibt es meist eine Erklärung, etwa eine schwierige Stellung der Planeten oder ein Gegenmittel, das nicht befolgt wurde. Ob du an Astrologie glaubst oder nicht, es gibt keinen einfachen Test, den ein Kunde machen kann. Bei Turnschuhen bezahlst du für den Schuh. Bei einem Vertrauensgut bezahlst du für Vertrauen und dafür, wie du dich durch das Gespräch gefühlt hast.
+
+Die Psychologie fügt noch eine Ebene hinzu. 1948 gab ein Psychologe namens Bertram Forer 39 Studenten einen Persönlichkeitstest. Eine Woche später erhielt jeder Student eine angeblich persönliche Beschreibung. Jeder Student bekam denselben Text, den Forer aus einem Astrologiebuch vom Zeitungskiosk zusammengestellt hatte. Er enthielt Sätze wie „Sie haben ein großes Bedürfnis, von anderen Menschen gemocht und bewundert zu werden.“ Im Durchschnitt bewerteten die Studenten die Genauigkeit mit mehr als 4 von 5. Das wurde als Barnum-Effekt bekannt. Menschen erkennen sich in allgemeinen Aussagen wieder, die auf fast jeden passen könnten. Das bedeutet nicht, dass jede Deutung gefälscht ist. Es bedeutet, dass eine Deutung, die sich genau anfühlt, kein Beweis dafür ist, dass sie es auch ist.
+
+# Wie die Uhr weiterläuft
+
+Wenn sich Qualität nicht prüfen lässt, muss das Geschäft Vertrauen auf andere Weise gewinnen, und der Aufbau von AstroTalk tut das Schritt für Schritt. Ein erster Chat von etwa zwei Minuten ist kostenlos. Du beginnst zu glauben, dass sie vielleicht etwas wissen, was du nicht weißt. Danach läuft der Chat nach Zeit und wird aus einem Guthaben in der App bezahlt. Du lädst Geld auf, du beginnst zu chatten, und die Uhr läuft. Wenn das Guthaben aufgebraucht ist, endet der Chat, außer du lädst sofort nach.
+
+Das ist ein Freemium-Trichter. Die kostenlosen Minuten kosten das Unternehmen sehr wenig und locken die Menschen herein. Viele Nutzer laden jeweils nur ein paar hundert Rupien auf, und eine von ihnen sagte, die App mache es sehr leicht, immer weiterzumachen. Die durchschnittliche Bestellung bei AstroTalk liegt bei etwa ₹210, und wiederkehrende Nutzer solcher Apps geben jeden Monat etwa dreimal so viel aus. Beliebte Astrologen verlangen mehr pro Minute, und Nutzer können sie nach Preis und Bewertung sortieren. Eine Bewertung ist eines der wenigen verfügbaren Signale, aber sie misst, wie zufrieden sich die Menschen fühlten, nicht, ob der Rat richtig war.
+
+Das Unternehmen verkauft außerdem Edelsteine, Kristalle und andere Produkte, und dieser Shop verdiente im FY26 ₹166 crore. Internationale Kunden, von denen man mehr verlangen kann, wuchsen innerhalb eines Jahres von 20 Prozent auf 37 Prozent des Umsatzes. Wenn der Käufer die Qualität nicht beurteilen kann, hat der Verkäufer Macht, und deshalb sind Regeln wichtig. SEBI hat Menschen bestraft und gesperrt, die Aktientipps auf Grundlage von Astrologie gaben. Indien hat kein Gesetz, das speziell für Astrologie-Apps geschrieben wurde, aber die Werberegeln gelten trotzdem. Die Werbeaufsicht ASCI sagt, dass Apps keine garantierten Ergebnisse versprechen dürfen und jede Behauptung mit Daten belegen müssen.
+
+# Schlussgedanken
+
+Gehen wir zurück zu der Studentin, die auf ein Jobangebot wartete. Sie konnte nicht sagen, ob der Astrologe recht hatte, und wahrscheinlich wird sie es nie können. Was sie beurteilen konnte, war, wie sie sich nach dem Chat fühlte. In einem Land mit etwa 0,75 Psychiatern pro 100.000 Menschen ist eine ruhige Stimme am Telefon um Mitternacht etwas, wofür viele ängstliche junge Menschen bezahlen.
+
+Das ist die eigentliche Lehre von AstroTalk. Wenn Menschen die Qualität dessen, was sie kaufen, nicht messen können, bezahlen sie am Ende für etwas anderes, etwa für Trost, Aufmerksamkeit oder ein Gefühl von Gewissheit. Dasselbe Problem gibt es bei Ärzten, Nachhilfelehrern, Finanzberatern und Mechanikern. Immer wenn du für einen Rat bezahlst, lohnt es sich zu fragen, ob du jemals prüfen könntest, ob er richtig war. Wenn nicht, denk darüber nach, wem du vertraust und warum.

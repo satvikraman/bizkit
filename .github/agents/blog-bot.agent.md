@@ -734,7 +734,9 @@ Pick exactly ONE category per post.
 
 Do not run resize-only if no image exists yet — the skill covers Gemini generation, download, move, and resize.
 
-Proceed only after Phase 1 is approved (or when running image-batch mode).
+The image is generated through Gemini in the user's Chrome, driven by the browsermcp `browser` tool. Do not draw images with local Pillow scripts such as `scripts/gen_image_*.py`. On Windows, follow the skill's **Windows** section, which covers venv paths, `%TEMP%`, quote escaping, the `fill … --submit` call and copying the download.
+
+Proceed only after Phase 1 is approved (or when running image-batch mode). After saving, show the user the 664×548 image and ask whether to keep it or regenerate it.
 
 ---
 
@@ -768,6 +770,20 @@ git push origin main
 ```
 
 GitHub Actions renders the site via `.github/workflows/publish-gh-pages.yml`.
+
+### Verify the search index
+
+Each Quarto profile render writes its own `docs/search.json`. The workflow saves one copy per profile and merges them with `jq` in the "Merge search indexes" step, so the site search covers every language. After pushing:
+
+1. Wait for the run to finish: `gh run watch $(gh run list --workflow publish-gh-pages.yml --limit 1 --json databaseId -q '.[0].databaseId') --exit-status`.
+2. Check that the deployed index has the new post in all six languages:
+
+```bash
+curl -s https://bizkit.co.in/search.json -o "$TEMP/search.json"
+python -c "import json,sys; d=json.load(open(sys.argv[1],encoding='utf-8')); print(sorted({x['href'].split('#')[0] for x in d if 'blog/YYYYMMDD/' in x['href']}))" "$TEMP/search.json"
+```
+
+(`jq` is not installed locally on Windows, so use Python.) Expect all six pages: `index-de/en/hi/kn/ta/te.html`. GitHub Pages can cache for a few minutes, so re-check once before concluding it failed. If it is 0, or only one language shows up, the merge step is broken. Fix the workflow before posting to WhatsApp.
 
 ---
 
