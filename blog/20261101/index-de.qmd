@@ -1,0 +1,44 @@
+---
+title: "Der Samstag, den Henry Ford verschenkte"
+date: 2026-11-01
+subtitle: '"Ein freier Tag ist kein Tag des Rausches mehr." — Henry Ford'
+description: "1926 schickte einer der reichsten Männer der Welt seine Arbeiter samstags nach Hause und bezahlte sie trotzdem weiter. Er bestand darauf, dass das nichts mit Güte zu tun hatte."
+image: "./title_20261101.png"
+twitter-card: {image: "./title_20261101.png"}
+open-graph: {image: "./title_20261101.png"}
+categories: ["Unternehmensentscheidungen"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Einleitung
+
+Im Herbst 1926 kündigte einer der reichsten Männer der Welt an, dass seine Fabriken samstags und sonntags nicht mehr arbeiten würden. Eine Woche bei der Ford Motor Company sollte nun aus fünf Tagen zu je acht Stunden bestehen, insgesamt vierzig Stunden. Die Männer würden, mit Henry Fords Worten, trotzdem „“ erhalten. In einigen Abteilungen war das zuvor monatelang still erprobt worden, doch jetzt war es offiziell.
+
+Das klingt nach Wohltätigkeit. Ford sagte, das sei es nicht. In einem Interview mit dem Journalisten Samuel Crowther im selben Jahr sagte er offen, „“ Warum also sollte ein nüchtern rechnender Geschäftsmann sechs Tageslöhne für fünf Tage Arbeit zahlen? Hundert Jahre später halten die meisten von uns das zweitägige Wochenende für selbstverständlich. Die Antwort auf Fords Rätsel erklärt, warum es das Wochenende überhaupt gibt.
+
+Vor Ford hatte das Wochenende eine wechselvolle Geschichte. Im Großbritannien des achtzehnten und neunzehnten Jahrhunderts erschienen viele gelernte Handwerker montags einfach nicht zur Arbeit. Sie hatten den Sonntag mit Trinken, Freunden oder Erholung verbracht, und der verlorene Tag wurde zu einem inoffiziellen Feiertag, den man „“, also „“, nannte. Schließlich boten die Arbeitgeber einen Handel an. Die Arbeiter bekamen den Samstagnachmittag frei, wenn sie am Montagmorgen erschienen, und Mitte des 19. Jahrhunderts war der freie Samstagnachmittag in Großbritannien weit verbreitet.
+
+# Warum mehr zahlen als nötig?
+
+Ford hatte eine Version dieser Idee bereits ausprobiert. Bis 1913 lag die Fluktuationsrate in seiner Fabrik in Highland Park bei 370 Prozent. Einfach gesagt musste das Unternehmen im Laufe eines Jahres fast vier Menschen einstellen, um eine einzige Stelle besetzt zu halten. Das Fließband war schnell und eintönig, und die Männer kündigten ständig. Jeder neue Arbeiter musste gefunden, angelernt und eingearbeitet werden, und mit jedem Abgang war diese Mühe verloren.
+
+Am 5. Januar 1914 verkündeten Ford und sein Partner James Couzens den Fünf-Dollar-Tag. Ein Arbeiter, der etwa $2.30 am Tag verdient hatte, konnte nun durch eine Gewinnbeteiligung $5 nach Hause bringen, mehr als das Doppelte. Innerhalb weniger Tage strömten Tausende Arbeitssuchende nach Detroit. Es kam zu Krawallen, und die Menge wurde bei eisigem Januarwetter mit Feuerwehrschläuchen zurückgedrängt. Die Prämie war außerdem an Bedingungen geknüpft, und eine „“ schickte Kontrolleure in die Wohnungen der Arbeiter, um ihren Alkoholkonsum, ihre Ersparnisse und ihre Wohnverhältnisse zu prüfen.
+
+Ökonomen gaben dem, was Ford tat, später einen Namen. Normalerweise nehmen wir an, dass ein Unternehmen den niedrigsten Lohn zahlt, mit dem es genug Arbeitskräfte findet. Ein Effizienzlohn ist ein Lohn, der bewusst über diesem Niveau liegt, weil das zusätzliche Geld das Verhalten der Menschen verändert. Ein Arbeiter, der weit mehr verdient, als jede andere Fabrik bietet, hat bei einer Entlassung viel zu verlieren, also arbeitet er härter und kündigt seltener. Das Unternehmen kann außerdem die Besten aus einer langen Schlange von Bewerbern auswählen.
+
+1986 untersuchten die Ökonomen Daniel Raff und Lawrence Summers Fords Geschichte erneut, um diese Theorie zu prüfen. Sie fanden, dass die Belege die Theorie „“. Es gab lange Schlangen für Stellen bei Ford, und nach dem Fünf-Dollar-Tag stiegen Produktivität und Gewinne. Ford selbst nannte ihn später „“. Ein höherer Lohn hatte jedes Auto billiger in der Herstellung gemacht.
+
+# Die Kunden am Fließband
+
+1926 wandte Ford dasselbe Denken auf die Zeit an. Er erzählte Crowther, dass das Unternehmen seit drei oder vier Jahren zwischen Fünf- und Sechstagewochen gewechselt habe. Die Erfahrung sei, „“. Nach zwei freien Tagen, sagte er, kämen die Männer „“ zurück, dass sie besser arbeiteten.
+
+Spätere Forschung deutet darauf hin, dass er nicht nur prahlte. Der Ökonom John Pencavel untersuchte Munitionsarbeiter in Großbritannien während des Ersten Weltkriegs, die meisten von ihnen Frauen, deren Arbeitszeiten und Produktion sorgfältig aufgezeichnet worden waren. Bis etwa 49 Stunden pro Woche stieg die Produktion im gleichen Maß wie die Stunden. Darüber hinaus brachte jede zusätzliche Stunde weniger, und die Produktion bei 70 Stunden unterschied sich kaum von der bei 56 Stunden. Wochen ohne Ruhetag brachten etwa 10 Prozent weniger, selbst wenn die Gesamtstunden gleich waren.
+
+Ford hatte noch einen zweiten Grund, und den nannte er den wichtigsten. „“, sagte er. Ein Arbeiter, der von morgens bis abends in der Fabrik festsitzt, so argumentierte er, „“. Menschen kaufen die meisten Dinge in ihrer Freizeit, wenn sie reisen, einkaufen und neue Wünsche entdecken. Das Wochenende gab Fords Arbeitern sowohl das Geld als auch die Zeit, um Kunden zu werden, für seine Autos und für alles andere, was die amerikanische Industrie herstellte.
+
+# Schlussgedanken
+
+Indien führt gerade seine eigene Version dieser Debatte. Im Oktober 2023 sagte der Infosys-Mitgründer Narayana Murthy, junge Inder sollten mindestens 70 Stunden pro Woche arbeiten, wenn das Land mit Volkswirtschaften wie China mithalten wolle. Die Bemerkung löste eine heftige Debatte aus. Indiens neue Arbeitsgesetzbücher erlauben inzwischen eine Viertagewoche mit 12-Stunden-Tagen und drei bezahlten freien Tagen, solange die Gesamtzeit innerhalb von 48 Stunden bleibt. Das Arbeitsministerium hat erklärt, dies sei „“.
+
+Fords Geschichte zeigt einen anderen Weg, diese Debatte zu beurteilen. Großzügig wirkt er nur, wenn man Löhne und Arbeitszeiten ausschließlich als Kosten betrachtet. Er sah sie als Investitionen. Höhere Löhne kauften Treue und Einsatz, Ruhe kaufte konzentriertere Arbeit, und freie Zeit machte aus Arbeitern Kunden. Die nützliche Frage ist nicht, wie viele Stunden Menschen bei der Arbeit verbringen, sondern was jede dieser Stunden hervorbringt und was die Menschen mit dem Rest ihrer Woche anfangen.

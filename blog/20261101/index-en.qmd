@@ -1,0 +1,44 @@
+---
+title: "The Saturday Henry Ford Gave Away"
+date: 2026-11-01
+subtitle: '"A day off is no longer a day drunk." — Henry Ford'
+description: "In 1926, one of the richest men in the world told his workers to stay home on Saturdays, and kept paying them for it. He insisted it had nothing to do with kindness."
+image: "./title_20261101.png"
+twitter-card: {image: "./title_20261101.png"}
+open-graph: {image: "./title_20261101.png"}
+categories: ["Corporate Actions"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Introduction
+
+In the autumn of 1926, one of the richest men in the world announced that his factories would stop working on Saturdays and Sundays. A week at the Ford Motor Company would now be five days of eight hours, forty hours in all. The men would still be paid, in Henry Ford's words, "the same pay equivalent as for a full six day week." Months of quiet trials in some departments had come before this, but now it was official.
+
+It sounds like charity. Ford said it was not. In an interview that year with the journalist Samuel Crowther, he said plainly, "Sentiment has no place in industry." So why would a hard-headed businessman pay six days' wages for five days' work? A hundred years later, most of us treat the two-day weekend as normal. The answer to Ford's puzzle explains why it exists at all.
+
+The weekend had a messy history before Ford. In eighteenth and nineteenth century Britain, many skilled artisans simply did not turn up on Mondays. They had spent Sunday drinking, meeting friends or recovering, and the lost day became an unofficial holiday known as "Saint Monday." Employers eventually offered a deal. Workers could have Saturday afternoon off if they arrived on Monday morning, and by the mid-1800s the Saturday half-holiday was common in Britain.
+
+# Why Pay More Than You Have To?
+
+Ford had already tested a version of this idea. By 1913, his Highland Park factory had a labour turnover rate of 370 percent. In simple terms, the company had to hire nearly four people over a year to keep one job filled. The assembly line was fast and repetitive, and men quit constantly. Each new worker had to be found, trained and given time to learn, and each departure threw that effort away.
+
+On 5 January 1914, Ford and his partner James Couzens announced the five-dollar day. A worker earning about $2.30 a day could now take home $5, more than double, through a profit-sharing bonus. Within days, thousands of job-seekers came to Detroit. Riots broke out, and the crowds were pushed back with fire hoses in the freezing January weather. The bonus also came with conditions, and a "Sociological Department" sent inspectors to workers' homes to check on their drinking, savings and living arrangements.
+
+Economists later gave a name to what Ford was doing. We usually assume a company pays the lowest wage that will attract enough workers. An efficiency wage is a wage set deliberately above that level, because the extra pay changes how people behave. A worker earning far more than any other factory offers has a lot to lose if he is fired, so he works harder and is less likely to quit. The company also gets to pick the best people from a long line of applicants.
+
+In 1986, the economists Daniel Raff and Lawrence Summers went back to Ford's history to test this theory. They found the evidence "strongly supportive." There were long queues for Ford jobs, and productivity and profits rose after the five-dollar day. Ford himself later called it "one of the finest cost-cutting moves we ever made." A higher wage had made each car cheaper to build.
+
+# The Customers on the Assembly Line
+
+In 1926, Ford applied the same thinking to time. He told Crowther that the company had been moving between five-day and six-day weeks for three or four years. Its experience was that "we can get at least as great production in five days as we can in six." The men, he said, came back after two days off "so fresh and keen" that they worked better.
+
+Later research suggests he was not just boasting. The economist John Pencavel studied munitions workers in Britain during the First World War, most of them women, whose hours and output were carefully recorded. Up to about 49 hours a week, output rose in step with hours. Beyond that, each extra hour added less, and output at 70 hours was barely different from output at 56. Weeks without a day of rest produced about 10 percent less, even when total hours were the same.
+
+Ford also had a second reason, and he called it the most important one. "The people who consume the bulk of goods are the people who make them," he said. A worker stuck in the factory from dawn until dusk, he argued, "would have little use for an automobile." People buy most things in their free time, when they travel, shop and discover new wants. A weekend gave Ford's workers both the money and the hours to become customers, for his cars and for everything else American industry was making.
+
+# Final Thoughts
+
+India is now having its own version of this argument. In October 2023, Infosys co-founder Narayana Murthy said young Indians should work at least 70 hours a week if the country wants to compete with economies like China. The remark started a fierce debate. India's new labour codes, meanwhile, allow a four-day week of 12-hour days with three paid days off, as long as the total stays within 48 hours. The labour ministry has said this is "an option, not an obligation."
+
+Ford's story suggests a different way to judge that debate. He looked generous only if wages and hours are treated as costs and nothing more. He treated them as investments. Higher pay bought loyalty and effort, rest bought sharper work, and free time turned workers into customers. The useful question is not how many hours people spend at work, but what each of those hours produces, and what people do with the rest of their week.
