@@ -5,4 +5,5 @@
 /post_source/
 scripts/.pageview_salt
 __pycache__/
-scripts/set_pageviews_postgres.py
+scripts/set_post.py
+scripts/post.py

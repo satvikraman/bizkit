@@ -18,6 +18,25 @@ Generate `title_YYYYMMDD.png` (664×548) for a blog folder using Gemini Images +
 - Chrome tab available for **user-browsermcp**
 - Python venv at `.venv/` with Pillow installed
 
+## Windows (tested 2026-11-30)
+
+The macOS/Linux commands below need these changes on Windows (Git Bash):
+
+| Step | Windows version |
+|------|-----------------|
+| Python | `.venv/Scripts/python.exe` instead of `.venv/bin/python` |
+| Prompt file | `copy-prompt` writes to `%TEMP%\blog_prompt_YYYYMMDD.txt` (it prints the path), not `/tmp` |
+| Clipboard crash | If the post contains `₹`, `copy-prompt` fails with `UnicodeEncodeError` when it copies to the clipboard (`clip`). The prompt file is written before the crash, so read `%TEMP%\blog_prompt_YYYYMMDD.txt` |
+| Quotes | Replace every `"` in the prompt with `'` before sending, because the browsermcp `fill "<text>"` argument is itself double-quoted |
+| Gemini URL | `gemini.google.com/images` redirects to the normal chat (`/app?redirectTo=images`). The chat box generates images fine |
+| Submit | One `browser` call: `fill <textbox ref> "<prompt>" --submit`, then `wait 45000`, then `screenshot` |
+| Download | `find "Download"` → click the `Download full size image` button → `wait 8000` |
+| Save + resize | Skip the `.sh` scripts. Run `cp "$(ls -t ~/Downloads/Gemini_Generated_Image*.png \| head -1)" blog/YYYYMMDD/title_YYYYMMDD.png` and then `.venv/Scripts/python.exe scripts/resize_image.py blog/YYYYMMDD` |
+
+Before the copy, check with `ls -lt ~/Downloads/Gemini_Generated_Image* | head -2` that the newest file has just been downloaded.
+
+Gemini tends to produce text-heavy infographics. If a less busy header is wanted, ask for another version in the same chat.
+
 ## Find Target Folder
 
 **Single folder:** user provides `YYYYMMDD`.
