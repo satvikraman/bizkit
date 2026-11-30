@@ -1,0 +1,48 @@
+---
+title: "Das Lederjacken-Problem"
+date: 2026-11-15
+subtitle: '"Unternehmen brechen nicht zusammen, wenn der Chef geht." — Peter Cappelli'
+description: "Nvidia hat Zehntausende Beschäftigte und baut die Chips, auf denen der gesamte KI-Boom läuft. Warum also verloren Anleger Hunderte Milliarden Dollar in dem Moment, in dem ein einziger Mann zur Tür hinausging?"
+image: "./title_20261115.png"
+twitter-card: {image: "./title_20261115.png"}
+open-graph: {image: "./title_20261115.png"}
+categories: ["Unternehmensentscheidungen"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Einleitung
+
+Am Donnerstag, dem 12. November, veröffentlichte Nvidia eine kurze Mitteilung. Jensen Huang, der das Unternehmen 1993 mitgegründet und 33 Jahre lang geführt hatte, war mit sofortiger Wirkung als Vorstandschef zurückgetreten. Einen Grund nannte das Unternehmen nicht. Finanzchefin Colette Kress sollte übergangsweise die Führung übernehmen und dabei ihre bisherige Aufgabe behalten, und der Verwaltungsrat ernannte mit Harvey Jones zum ersten Mal einen eigenen Vorsitzenden.
+
+Die Wochen davor waren schwierig gewesen. Medien berichteten, Huang habe eine Beziehung mit einer Geschäftsfrau gehabt, die angeblich Verbindungen zum chinesischen Geheimdienst hatte, und die unabhängigen Mitglieder des Verwaltungsrats hatten einen ehemaligen US-Staatsanwalt mit einer Untersuchung beauftragt. Nvidia erklärte, es gebe keinen Grund zu der Annahme, dass Firmengeheimnisse in Gefahr geraten seien. Die Anleger waren trotzdem nervös. Zwischen dem 6. Oktober und dem 10. November fiel der Aktienkurs von Nvidia von etwa $239 auf $169, ein Rückgang von rund 29 Prozent und etwa $1,46 Billionen an Börsenwert. Ein Teil davon ging auf einen allgemeinen Ausverkauf bei KI-Aktien zurück.
+
+Dann kam der Rücktritt, und die Aktie fiel zum Handelsbeginn um weitere etwa 10 Prozent. Genau das ist seltsam. Huang entwirft nicht jeden Chip und unterschreibt nicht jeden Kundenvertrag. Nvidia baut die Prozessoren, auf denen der größte Teil der weltweiten KI läuft, und beschäftigt Zehntausende Menschen. Warum sollte der Abgang einer einzigen Person den Wert des ganzen Unternehmens verändern?
+
+# Wie viel ist ein Mensch wert?
+
+Ein Aktienkurs ist eine Schätzung über die Zukunft. Wer Nvidia-Aktien kauft, bezahlt nicht für die Gebäude und Patente, die das Unternehmen heute besitzt. Er bezahlt für die Gewinne, die er über viele Jahre erwartet. Diese Gewinne hängen von Entscheidungen ab, die noch gar nicht getroffen wurden, etwa welche Chips gebaut werden, um welche Kunden man sich bemüht und wo man investiert. Die eigentliche Frage der Anleger ist also einfach. Wer trifft diese Entscheidungen, und werden sie gut sein?
+
+Bei Nvidia lautete die Antwort immer ein einziger Mann. Das Unternehmen hat eine ungewöhnlich flache Struktur, in der die meisten leitenden Manager direkt an Huang berichten. Das kann ein Unternehmen schnell machen, weil Entscheidungen nicht viele Ebenen hinaufwandern müssen. Es bedeutet aber auch, dass jede Linie im Organigramm plötzlich zu einem leeren Stuhl führt, wenn die Person in der Mitte geht.
+
+Huang hatte es außerdem vermieden, einen Nachfolger zu benennen. Ehemalige Manager sagten, er habe ungern eine Nachfolge geplant, weil er glaubte, das könne Rivalitäten im Unternehmen auslösen. Beobachter brachten Namen ins Spiel, etwa Kress, Ian Buck, der bei Nvidia das Geschäft mit beschleunigtem Rechnen leitet, und Rene Haas, einen ehemaligen Nvidia-Manager, der heute den Chipentwickler Arm führt. Keiner von ihnen war ausgewählt worden. Die Anleger standen nicht nur vor einem Verlust, sondern vor einer Lücke.
+
+Ökonomen nennen das Schlüsselpersonenrisiko. Gemeint ist die Gefahr, dass ein Unternehmen so stark von einer Person abhängt, dass ihr Verlust seinem Wert schadet. Manche Unternehmen geben das offen zu. Im Jahresbericht von Tesla hieß es einmal, man sei „in hohem Maße von den Diensten von Elon Musk abhängig“. Bei Nvidia hatte das Risiko noch eine weitere Ebene. Das Unternehmen hält Beteiligungen an anderen Firmen im Wert von etwa $99 Milliarden und hat Lieferanten rund $279 Milliarden zugesagt, um Fertigung und Speicher zu sichern. Viele dieser Geschäfte waren von Huangs eigenem Urteil geprägt. Nun mussten sich die Anleger fragen, wer sie künftig steuern würde.
+
+Es gibt noch eine letzte Wendung. Huang besaß nur etwa 3,5 Prozent von Nvidia und hatte keine besonderen Stimmrechte, anders als Mark Zuckerberg bei Meta. Deshalb hatten der Verwaltungsrat und die Aktionäre die Macht, ihn abzusetzen. Ein Gründer, der die meisten Stimmen hält, ist viel schwerer zu entfernen, was wiederum eigene Risiken mit sich bringt.
+
+# Haben die Märkte so etwas schon einmal erlebt?
+
+Apple erlebte mit Steve Jobs etwas Ähnliches. Als er 2004, 2009 und 2011 eine krankheitsbedingte Auszeit ankündigte, fiel die Apple-Aktie jedes Mal, 2004 in den folgenden Tagen um etwa 7,9 Prozent, 2009 um etwa 10,8 Prozent und 2011 am Morgen nach der Ankündigung um etwa 3,5 Prozent. Doch während seiner sechsmonatigen Abwesenheit im Jahr 2009, als Tim Cook das Tagesgeschäft führte, stieg die Apple-Aktie um etwa 60 Prozent. Der breitere Nasdaq-Index legte im selben Zeitraum nur um 23 Prozent zu.
+
+Peter Cappelli, Professor an der Wharton School, argumentierte 2011, dass Anleger einen häufigen Fehler machen. Sie schreiben einzelnen Führungskräften zu viel von dem zu, was große Organisationen leisten. Er verwies auf Studien über Vorstandschefs, die unerwartet gestorben waren. In diesen Fällen brachen die Aktienkurse nicht ein. Oft stiegen sie sogar.
+
+Auch Indien hat ein eigenes Beispiel. Im August 2017 trat Vishal Sikka als Chef von Infosys zurück. Er nannte ein „ständiges Trommelfeuer von Ablenkungen“ und einen langen öffentlichen Streit mit den Gründern des Unternehmens, darunter Narayana Murthy, als Gründe. Die Infosys-Aktie fiel an einem Tag um mehr als 13 Prozent, wodurch etwa $4,85 Milliarden an Wert verloren gingen. Der operative Chef des Unternehmens, U.B. Pravin Rao, wurde Übergangschef, und Infosys machte weiter. Bestraft hat der Markt an jenem Tag nicht nur den Verlust eines Mannes. Bestraft hat er den Streit an der Spitze und die Frage, wer eigentlich das Sagen hatte.
+
+# Schlussgedanken
+
+War der Kursrückgang von 10 Prozent also ein Urteil, dass Nvidia ohne Huang nicht überleben kann? Wahrscheinlich nicht. Die Ingenieure waren immer noch da, und die Kunden brauchten immer noch Chips. Der Rückgang war der Preis des Nichtwissens. Die Anleger konnten sehen, dass Nvidia seine Entscheidungen um eine einzige Person herum aufgebaut hatte und keinen klaren Plan für den Tag hatte, an dem er geht.
+
+Genau das ist eine Nachfolgeplanung. Sie ist eine Art Versicherung, billig zu haben und teuer, wenn sie fehlt. Dieselbe Idee gilt weit über Nvidia hinaus, ob für einen Familienladen, den nur der Inhaber zu führen weiß, oder für eine Cricket-Mannschaft, die um einen einzigen Schlagmann herum aufgebaut ist. Wenn du beurteilst, was etwas wert ist, stelle eine einfache Frage. Was passiert, wenn die eine Person, von der alle abhängen, plötzlich nicht mehr da ist?
+
+*Eine Anmerkung, die nach dem Schreiben dieses Beitrags hinzugefügt wurde. Am 23. November beschloss der Verwaltungsrat von Nvidia einstimmig, Huang wieder als Vorstandschef einzusetzen, und erklärte, er habe dazu Hinweise von hochrangigen Stellen der Regierung der Vereinigten Staaten erhalten. Die Nvidia-Aktie stieg daraufhin stark an.*
