@@ -1,7 +1,7 @@
 ---
 title: "When Will My Ex Come Back?"
 date: 2026-11-08
-subtitle: '"The forecasts may tell you a great deal about the forecaster; they tell you nothing about the future." — Warren Buffett'
+subtitle: '"The fault, dear Brutus, is not in our stars, but in ourselves." — William Shakespeare'
 description: "An app where people pay by the minute to talk to astrologers is now worth a billion dollars. The money says less about the stars than about a strange kind of product, one you cannot check even after you have paid for it."
 image: "./title_20261108.png"
 twitter-card: {image: "./title_20261108.png"}

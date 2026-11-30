@@ -1,7 +1,7 @@
 ---
 title: "Wann kommt mein Ex zurück?"
 date: 2026-11-08
-subtitle: '"Die Prognosen mögen Ihnen viel über den Prognostiker verraten, über die Zukunft verraten sie Ihnen nichts." — Warren Buffett'
+subtitle: '"Die Schuld, lieber Brutus, liegt nicht in unseren Sternen, sondern in uns selbst." — William Shakespeare'
 description: "Eine App, in der Menschen pro Minute bezahlen, um mit Astrologen zu sprechen, ist jetzt eine Milliarde Dollar wert. Das Geld sagt weniger über die Sterne aus als über eine seltsame Art von Produkt, eines, das man nicht einmal prüfen kann, nachdem man dafür bezahlt hat."
 image: "./title_20261108.png"
 twitter-card: {image: "./title_20261108.png"}

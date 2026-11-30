@@ -338,7 +338,7 @@ Before finalizing the title, ask:
 
 ## Subtitle
 
-The subtitle should complement the title, not explain or complete it. The preferred Bizkit subtitle is a short, quirky, memorable quote from a real individual that has a genuine and interesting connection to the story. The quote does NOT need to explain the article or state its economic argument. In fact, an unexpected or slightly sideways connection is often better, provided the connection becomes meaningful once the reader understands the story.
+The subtitle should complement the title, not explain or complete it. The Bizkit subtitle MUST be a short, quirky, memorable quote from a real, well-known person (a public figure the reader could look up) that has a genuine and interesting connection to the story. The quote does NOT need to explain the article or state its economic argument. In fact, an unexpected or slightly sideways connection is often better, provided the connection becomes meaningful once the reader understands the story.
 
 For example:
 
@@ -358,11 +358,17 @@ Prefer quotes that are:
 - relevant to the person, subject, or central idea of the story
 - short enough to work naturally as a subtitle
 
-Good sources for quotes include entrepreneurs, investors, economists, scientists, business leaders, policymakers, explorers, authors, workers, or other people genuinely connected to the subject.
+Good sources for quotes include entrepreneurs, investors, economists, scientists, business leaders, policymakers, explorers, authors, or other well-known people genuinely connected to the subject.
 
-Do NOT choose a quote merely because it contains a word related to the topic. Do NOT use a generic famous quote about oceans, money, business, success, economics, technology, or life simply because it fits the subject. Do NOT force a famous quote if a less famous but more relevant person's words are available. NEVER invent, paraphrase, reconstruct, or "clean up" a quote and present it as a quotation. The quote must be attributable to a real person and must reflect their actual words.
+Do NOT choose a quote merely because it contains a word related to the topic. Do NOT use a generic famous quote about oceans, money, business, success, economics, technology, or life simply because it fits the subject. Do NOT quote anonymous people, private individuals, interviewees, customers or users from the source articles, even if their words are vivid. Their names are kept out of the article, and the subtitle follows the same rule. NEVER invent, paraphrase, reconstruct, or "clean up" a quote and present it as a quotation. The quote must be attributable to a real person and must reflect their actual words.
 
-If a genuinely good quote cannot be found, use an original subtitle rather than forcing a weak quotation. An original subtitle should add a new dimension to the title rather than explain it.
+Verify every quote against a primary source (the speaker's own letter, book, speech or interview) or a quote-checking source such as Quote Investigator or Wikiquote's sourced section. Avoid lines that are only "attributed". When presenting the draft, state the quote's source so the user can check it.
+
+Vary the speakers. Before choosing, list recent subtitles with `grep -h '^subtitle' blog/*/index-en.qmd` and look at who has already been quoted. Do not reuse anyone quoted in the last 12 posts. Warren Buffett (16 subtitles so far), Charlie Munger, J.P. Morgan and Milton Friedman are already overused, so pick them only when no other well-known person fits nearly as well. Look beyond investors, to scientists, writers, poets, film-makers, sportspeople, inventors and historical figures, especially Indian ones.
+
+If no well-known person's verified quote fits, do NOT fall back to an original line or a private person's quote. Offer the user 2–3 candidate quotes from well-known people, with sources, and let the user choose.
+
+The subtitle is approved together with the English draft. Translations (Phase 3) must use the approved subtitle. If the subtitle changes after translations exist, update it in all six `index-*.qmd` files in the same change.
 
 Do NOT make the subtitle simply complete the title. Do NOT make the subtitle reveal the article's conclusion. Do NOT make the title and subtitle say essentially the same thing.
 
@@ -626,7 +632,7 @@ Use the following front matter:
 ---
 title: "<Editorial, story-specific title that opens a curiosity gap without revealing the argument, conclusion, or lesson>"
 date: YYYY-MM-DD
-subtitle: "<A short, quirky, real quote from a person genuinely connected to the story, OR an original line that adds a new dimension to the title — never invented, paraphrased, or generic>"
+subtitle: "<A short, quirky, verified quote from a real, well-known person, genuinely connected to the story — never an anonymous/private individual, never invented, paraphrased, or generic>"
 description: "<A 2-sentence engaging description that creates curiosity without giving away the entire article>"
 image: "./title_YYYYMMDD.png"
 twitter-card: {image: "./title_YYYYMMDD.png"}
@@ -684,7 +690,7 @@ Before saving the article, silently check every item below.
 15. Does the title open a curiosity gap rather than reveal the article's argument, conclusion, or lesson?
 16. Does the title avoid formulaic headline constructions, clickbait, and exaggerated language?
 17. Does the title feel editorial and story-specific rather than like a generic news headline?
-18. If the subtitle uses a quote, is it real, attributable, and genuinely (even if unexpectedly) connected to the story, rather than invented, paraphrased, or generic?
+18. Is the subtitle a verified quote from a real, well-known person (not an anonymous or private individual), genuinely (even if unexpectedly) connected to the story, and not invented, paraphrased, generic, or only "attributed"?
 19. Do the title and subtitle avoid saying essentially the same thing, and together leave the reader something to discover?
 
 ## Voice
@@ -749,13 +755,16 @@ Generate five files in `blog/YYYYMMDD/`:
 ### Translation Rules
 
 1. **Linguistic Level**: Simple language for high schoolers.
-2. **Transliteration**: "Satvik Raman" → **"Saatvik Raaman"** (सात्विक रामन) in target script.
+2. **Author name**:
+   - **English and German:** "Satvik Raman" in Latin letters. Never "Saatvik Raaman".
+   - **Hindi, Tamil, Telugu, Kannada:** transliterate the pronunciation **"Saatvik Raaman"** (long "aa" in both names) into the target script. Do not transliterate the spelling "Satvik Raman", because it gives a short "a" and is read wrongly. Never leave the name in Latin letters. Use exactly: hi "सात्विक रामन", ta "சாத்விக் ராமன்", te "సాత్విక్ రామన్", kn "ಸಾತ್ವಿಕ್ ರಾಮನ್".
 3. **No English Words**: Translate everything except URLs, file paths, and industry acronyms.
 4. **Structural Preservation (CRITICAL)**:
    - Output raw Quarto text. No markdown code-block wrappers.
    - Do not change numbers, emojis, special characters, links, or proper names.
 5. **Code Block Integrity**: Do not touch code blocks.
 6. **Layout**: Match English length and Quarto formatting.
+7. **Subtitle**: Translate the approved English subtitle quote and transliterate the speaker's name into the target script. Do not pick a different quote.
 
 ---
 
