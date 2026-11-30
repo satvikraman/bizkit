@@ -1,0 +1,52 @@
+---
+title: "The Most Expensive City Nobody Lives In"
+date: 2026-11-22
+subtitle: '"Nobody knows anything." — William Goldman, screenwriter'
+description: "On 19 November, a video game made about $1.84 billion in a single day. In the same industry, thousands of people who make games have lost their jobs."
+image: "./title_20261122.png"
+twitter-card: {image: "./title_20261122.png"}
+open-graph: {image: "./title_20261122.png"}
+categories: ["Corporate Actions"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Introduction
+
+On Thursday, 19 November 2026, Grand Theft Auto VI finally went on sale. It came thirteen years after GTA V. By the end of launch day, the market research firm Sensor Tower estimated that it had sold about 19 million copies and earned about $1.84 billion, counting months of pre-orders. GTA V had held the record with $815.7 million in its first 24 hours. The new game more than doubled it, and critics gave it a score of 99 out of 100.
+
+The company behind it, Take-Two Interactive, has never said what the game cost to make. Most estimates assume at least $1 billion, before spending on advertising. Here is the strange part. In the two years before this record launch, an estimated 24,000 people in the games industry lost their jobs. Ubisoft, the French company behind Assassin's Creed, reported a loss of almost $1.7 billion and cancelled seven games. Meanwhile, a game called Schedule I, made by a single developer, earned over $50 million in its first month.
+
+So why would anyone spend a billion dollars on one game, in an industry where so many companies are struggling?
+
+# The First Copy Costs a Billion Dollars
+
+Think about what it takes to make one copy of GTA VI. Someone has to design a whole fictional state, based on Florida, with a city called Vice City at its centre. Huge teams of artists, programmers, writers, actors and testers work for years to build every street, car, shop and character. All of that money is spent before a single player presses start.
+
+Now think about the second copy. For a digital download, it costs almost nothing. The same is true for the ten millionth copy. Economists have names for these two kinds of cost. A fixed cost is paid once, no matter how many units you sell. A marginal cost is the extra cost of producing one more unit. For a game like GTA VI, the fixed cost is enormous and the marginal cost is close to zero.
+
+If each copy costs almost nothing to make, then almost every rupee or dollar from each extra sale is profit, once the fixed cost is covered. At an average of about $97 per copy, roughly the first ten million copies go towards paying back the development budget alone. After that, the money mostly stays with the company. A game that sells 50 million copies is not five times better for the company than one that sells 10 million. It can be the difference between a huge profit and a loss that sinks a studio. Films, music and software work the same way. They are hits-driven businesses, where a few big successes pay for many failures.
+
+# Why the Bet Keeps Getting Bigger
+
+The fixed cost of making games has been rising for decades. In 2006, Take-Two told investors that a major game generally cost $5 to $20 million to make. The game designer Raph Koster collected data on more than 250 games and found that budgets for console and PC games had grown about ten times every ten years. Marketing adds another 75 to 100 percent.
+
+Players expect more detail with every new console. One veteran game artist estimated that creating a main character took about ten working days in 1997. Today it takes about a hundred. Multiply that by a city full of people, and the payroll becomes huge. Every year of delay adds another year of salaries before any money comes in.
+
+This is why the industry is in pain even as GTA VI breaks records. When a game costs this much, a company cannot afford many of them, and one failure can wipe out years of work. Big publishers now rely heavily on games that keep earning long after launch. About 81 percent of Take-Two's net bookings in a recent quarter came from recurring in-game spending, much of it from GTA Online. The company wants players to keep paying for years.
+
+Small studios work in a different way. Clair Obscur, made by a core team of about 30 people for under $10 million, sold more than five million copies. With a small fixed cost, a studio does not need a record-breaking hit to survive. A modest success is enough.
+
+# Where India Fits In
+
+Part of GTA VI was built in Bengaluru. In 2019, Rockstar, the Take-Two studio that makes GTA, bought a majority stake in Dhruva Interactive, an Indian studio founded in 1997. Dhruva had spent years building characters, environments and other parts of games for foreign companies. Rockstar has not said exactly what its Bengaluru team made, but a good share of the work happened in India.
+
+Indian players also paid less than Americans. The standard edition costs ₹5,999 in India, compared with $80 in the United States. Companies often set lower prices in countries where incomes are lower. Since an extra copy costs almost nothing to make, selling it cheaper still adds to profit.
+
+So why has India not produced a GTA of its own? Most Indian gamers play on phones, not consoles. One PwC study found that 74 percent of Indian gamers would rather watch advertisements than pay for things inside a game. Ads earn very little per player, and a billion-dollar fixed cost needs tens of millions of paying buyers. Without that kind of market at home, it is very hard for an Indian company to take such a risk.
+
+# Final Thoughts
+
+The record and the job losses are not two separate stories. They are the same economics. When almost all of the cost is paid before launch, the company is placing one huge bet. GTA VI won its bet. Many other companies placed smaller bets and lost them.
+
+The next time something digital seems expensive, or is free, ask a simple question. Where is the cost? It is usually not in the copy you receive. It was paid long before you ever saw the product.

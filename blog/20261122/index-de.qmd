@@ -1,0 +1,52 @@
+---
+title: "Die teuerste Stadt, in der niemand wohnt"
+date: 2026-11-22
+subtitle: '"Niemand weiß irgendetwas." — William Goldman, Drehbuchautor'
+description: "Am 19. November nahm ein Videospiel an einem einzigen Tag etwa $1,84 Milliarden ein. In derselben Branche haben Tausende Menschen, die Spiele entwickeln, ihre Arbeit verloren."
+image: "./title_20261122.png"
+twitter-card: {image: "./title_20261122.png"}
+open-graph: {image: "./title_20261122.png"}
+categories: ["Unternehmensentscheidungen"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Einleitung
+
+Am Donnerstag, dem 19. November 2026, kam Grand Theft Auto VI endlich in den Handel. Es erschien dreizehn Jahre nach GTA V. Nach Schätzung des Marktforschungsunternehmens Sensor Tower hatte es bis zum Ende des Erscheinungstages etwa 19 Millionen Exemplare verkauft und rund $1,84 Milliarden eingenommen, monatelange Vorbestellungen eingerechnet. Den Rekord hatte bis dahin GTA V gehalten, mit $815,7 Millionen in den ersten 24 Stunden. Das neue Spiel kam auf mehr als das Doppelte, und Kritiker gaben ihm 99 von 100 Punkten.
+
+Das Unternehmen dahinter, Take-Two Interactive, hat nie gesagt, was die Entwicklung des Spiels gekostet hat. Die meisten Schätzungen gehen von mindestens $1 Milliarde aus, noch ohne die Ausgaben für Werbung. Und hier wird es seltsam. In den zwei Jahren vor diesem Rekordstart haben schätzungsweise 24.000 Menschen in der Spielebranche ihre Arbeit verloren. Ubisoft, das französische Unternehmen hinter Assassin's Creed, meldete einen Verlust von fast $1,7 Milliarden und stellte sieben Spiele ein. Gleichzeitig nahm ein Spiel namens Schedule I, entwickelt von einer einzigen Person, in seinem ersten Monat über $50 Millionen ein.
+
+Warum also sollte jemand eine Milliarde Dollar für ein einziges Spiel ausgeben, in einer Branche, in der so viele Unternehmen Probleme haben?
+
+# Die erste Kopie kostet eine Milliarde Dollar
+
+Überleg einmal, was nötig ist, um eine einzige Kopie von GTA VI herzustellen. Jemand muss einen ganzen erfundenen Bundesstaat entwerfen, nach dem Vorbild Floridas, mit einer Stadt namens Vice City in der Mitte. Große Teams aus Grafikern, Programmierern, Autoren, Schauspielern und Testern arbeiten jahrelang daran, jede Straße, jedes Auto, jeden Laden und jede Figur zu bauen. Das ganze Geld ist ausgegeben, bevor auch nur ein Spieler auf Start drückt.
+
+Jetzt denk an die zweite Kopie. Als digitaler Download kostet sie fast nichts. Dasselbe gilt für die zehnmillionste Kopie. Ökonomen haben Namen für diese beiden Arten von Kosten. Fixkosten werden einmal bezahlt, egal wie viele Einheiten man verkauft. Grenzkosten sind die zusätzlichen Kosten für die Herstellung einer weiteren Einheit. Bei einem Spiel wie GTA VI sind die Fixkosten riesig und die Grenzkosten fast null.
+
+Wenn jede Kopie fast nichts kostet, ist fast jede Rupie oder jeder Dollar aus jedem weiteren Verkauf Gewinn, sobald die Fixkosten gedeckt sind. Bei durchschnittlich etwa $97 pro Kopie dienen ungefähr die ersten zehn Millionen Kopien allein dazu, das Entwicklungsbudget wieder hereinzuholen. Danach bleibt das Geld größtenteils beim Unternehmen. Ein Spiel, das 50 Millionen Kopien verkauft, ist für das Unternehmen nicht einfach fünfmal besser als eines, das 10 Millionen verkauft. Es kann den Unterschied zwischen einem riesigen Gewinn und einem Verlust ausmachen, der ein Studio untergehen lässt. Filme, Musik und Software funktionieren genauso. Das sind Geschäfte, die von Hits leben, bei denen wenige große Erfolge viele Misserfolge bezahlen.
+
+# Warum die Wette immer größer wird
+
+Die Fixkosten für die Entwicklung von Spielen steigen seit Jahrzehnten. 2006 sagte Take-Two seinen Investoren, dass ein großes Spiel in der Regel $5 bis $20 Millionen in der Entwicklung koste. Der Spieleentwickler Raph Koster sammelte Daten zu mehr als 250 Spielen und stellte fest, dass die Budgets für Konsolen- und PC-Spiele etwa alle zehn Jahre um das Zehnfache gewachsen sind. Das Marketing kommt mit weiteren 75 bis 100 Prozent obendrauf.
+
+Spieler erwarten mit jeder neuen Konsole mehr Details. Ein erfahrener Spielegrafiker schätzte, dass die Erstellung einer Hauptfigur 1997 etwa zehn Arbeitstage dauerte. Heute sind es etwa hundert. Multipliziert man das mit einer ganzen Stadt voller Menschen, werden die Lohnkosten gewaltig. Jedes Jahr Verzögerung bedeutet ein weiteres Jahr Gehälter, bevor überhaupt Geld hereinkommt.
+
+Deshalb leidet die Branche, obwohl GTA VI Rekorde bricht. Wenn ein Spiel so viel kostet, kann sich ein Unternehmen nicht viele davon leisten, und ein einziger Misserfolg kann jahrelange Arbeit zunichtemachen. Große Publisher setzen heute stark auf Spiele, die noch lange nach dem Start Geld einbringen. Etwa 81 Prozent der Nettobuchungen von Take-Two stammten in einem der letzten Quartale aus wiederkehrenden Ausgaben innerhalb der Spiele, ein großer Teil davon aus GTA Online. Das Unternehmen möchte, dass Spieler jahrelang weiter bezahlen.
+
+Kleine Studios arbeiten anders. Clair Obscur wurde von einem Kernteam aus etwa 30 Personen für weniger als $10 Millionen entwickelt und verkaufte sich mehr als fünf Millionen Mal. Mit niedrigen Fixkosten braucht ein Studio keinen Rekordhit, um zu überleben. Ein bescheidener Erfolg reicht.
+
+# Wo Indien ins Spiel kommt
+
+Ein Teil von GTA VI wurde in Bengaluru gebaut. 2019 kaufte Rockstar, das Studio von Take-Two, das GTA entwickelt, eine Mehrheitsbeteiligung an Dhruva Interactive, einem 1997 gegründeten indischen Studio. Dhruva hatte jahrelang Figuren, Umgebungen und andere Teile von Spielen für ausländische Unternehmen gebaut. Rockstar hat nicht genau gesagt, was sein Team in Bengaluru gemacht hat, aber ein guter Teil der Arbeit fand in Indien statt.
+
+Indische Spieler zahlten außerdem weniger als Amerikaner. Die Standard-Edition kostet in Indien ₹5.999, in den Vereinigten Staaten $80. Unternehmen setzen oft niedrigere Preise in Ländern fest, in denen die Einkommen niedriger sind. Da eine zusätzliche Kopie fast nichts kostet, bringt auch ein günstigerer Verkauf noch Gewinn.
+
+Warum hat Indien also kein eigenes GTA hervorgebracht? Die meisten indischen Gamer spielen auf dem Handy, nicht auf Konsolen. Eine Studie von PwC ergab, dass 74 Prozent der indischen Gamer lieber Werbung ansehen, als für Dinge innerhalb eines Spiels zu bezahlen. Werbung bringt pro Spieler sehr wenig ein, und Fixkosten von einer Milliarde Dollar brauchen Dutzende Millionen zahlende Käufer. Ohne einen solchen Markt im eigenen Land ist es für ein indisches Unternehmen sehr schwer, ein solches Risiko einzugehen.
+
+# Schlussgedanken
+
+Der Rekord und die verlorenen Arbeitsplätze sind keine zwei getrennten Geschichten. Dahinter steckt dieselbe Ökonomie. Wenn fast alle Kosten vor dem Start bezahlt werden, geht das Unternehmen eine einzige riesige Wette ein. GTA VI hat seine Wette gewonnen. Viele andere Unternehmen haben kleinere Wetten abgeschlossen und verloren.
+
+Wenn dir das nächste Mal etwas Digitales teuer vorkommt, oder kostenlos ist, stell eine einfache Frage. Wo stecken die Kosten? Meistens nicht in der Kopie, die du bekommst. Sie wurden lange bezahlt, bevor du das Produkt überhaupt gesehen hast.
