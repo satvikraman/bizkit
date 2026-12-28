@@ -1,0 +1,50 @@
+---
+title: "Das Handy, das mit dem Alter teurer wurde"
+date: 2026-12-20
+subtitle: '"Es gibt nie genug von irgendetwas, um alle, die es haben wollen, vollständig zufriedenzustellen." — Thomas Sowell'
+description: "Handys sollten eigentlich billiger werden, je älter sie sind. 2026 geschah bei einem der einfachsten Handys Indiens das Gegenteil, und der Grund dafür lag in weit entfernten Rechenzentren."
+image: "./title_20261220.png"
+twitter-card: {image: "./title_20261220.png"}
+open-graph: {image: "./title_20261220.png"}
+categories: ["Geld & Märkte"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Einleitung
+
+Im Oktober 2025 verkaufte Samsung in Indien ein einfaches Handy namens Galaxy M07. Es hatte 4 GB RAM und 64 GB Speicherplatz und kostete ₹6.999. Es war die Art von Handy, die eine Familie für die Großeltern kaufen würde oder für einen Schüler, der eines für den Unterricht braucht.
+
+Wir alle wissen, was danach normalerweise passiert. Ein Handy wird älter, neuere Modelle kommen auf den Markt, und der Preis sinkt. Doch im Juli 2026 kostete dasselbe Handy mit demselben Speicher ₹11.399. Es war beim Älterwerden etwa 60 Prozent teurer geworden.
+
+Es war nicht das einzige. In der ersten Hälfte des Jahres 2026 stiegen die Handypreise in Indien nach Angaben des Marktforschungsunternehmens Counterpoint im Durchschnitt um etwa 16 Prozent. Bei Handys unter ₹10.000 betrug der Anstieg etwa 32 Prozent. Zwischen Juli und September wurden 91 Prozent weniger Handys mit einem Preis unter 100 Dollar, also rund ₹9.000, an die Geschäfte verkauft als ein Jahr zuvor. Nichts an diesen Handys war besser geworden. Wofür bezahlten die Leute also plötzlich?
+
+# Das Teuerste im Inneren
+
+Ein Handy besteht aus vielen Teilen, zum Beispiel einem Bildschirm, einem Akku, einer Kamera und einem Prozessor. Es enthält auch Speicherchips, auf denen deine Apps und Fotos liegen. Kaum jemand denkt über sie nach, weil sie jahrelang billig waren.
+
+Vor einem Jahr kostete der Speicher in einem Handy für ₹10.000 den Hersteller etwa ₹1.200 bis ₹1.500. Im September 2026 waren es schon rund ₹5.000. Bei einem günstigen Handy macht der Speicher inzwischen mehr als die Hälfte der Kosten aller Teile aus.
+
+Drei Unternehmen, Samsung, SK Hynix und Micron, erzielen fast 90 Prozent des weltweiten Umsatzes mit dieser Art von Speicher. Sie stellen ihn auf dünnen, runden Siliziumscheiben her, die Wafer genannt werden. Eine Fabrik kann jeden Monat nur eine bestimmte Zahl von Wafern verarbeiten, und der Bau einer neuen Fabrik dauert Jahre.
+
+Nun ist ein neuer Kunde mit sehr viel Geld aufgetaucht. Künstliche Intelligenz, kurz KI, läuft in riesigen Rechenzentren, und die brauchen enorme Mengen an Speicher. Ein Teil davon ist eine besondere, sehr schnelle Art. Um dieselbe Menge dieses besonderen Speichers herzustellen, verbraucht eine Fabrik etwa dreimal so viele Wafer. Jeder Wafer, der an ein KI-Rechenzentrum geht, ist also ein Wafer, aus dem kein Speicher für Handys mehr werden kann.
+
+Ökonomen nennen das Opportunitätskosten. Die wahren Kosten, etwas zu nutzen, sind das, worauf du verzichtest, weil du es nicht für etwas anderes nutzt. Wenn du den Sonntagabend damit verbringst, ein Spiel anzuschauen, zählt zu den Kosten nicht nur die Eintrittskarte. Dazu zählen auch die Hausaufgaben, die du nicht gemacht hast. Für ein Speicherunternehmen sind die Kosten, einen Handyhersteller zu beliefern, das Geld, das ein Rechenzentrum für denselben Wafer bezahlt hätte.
+
+# Warum das billigste Handy verliert
+
+Sobald nicht genug für alle da ist, müssen die Käufer miteinander konkurrieren, und es wird zu einer Art Auktion. Unternehmen, die KI-Rechenzentren bauen, geben Milliarden aus und können mehr bezahlen. Handyhersteller müssen mithalten oder leer ausgehen. Allein in den ersten drei Monaten des Jahres 2026 hat sich der Vertragspreis für gewöhnlichen Speicher, also der Preis, der in Lieferverträgen mit großen Käufern vereinbart wird, fast verdoppelt.
+
+Auch teure Handys sind betroffen. Aber überleg einmal, wie sich derselbe Anstieg bei zwei verschiedenen Preisen anfühlt. Angenommen, der Speicher kostet ₹3.500 mehr. Das sind etwa 4 Prozent des Preises eines Handys für ₹80.000. Bei einem Handy, das für ₹10.000 verkauft wird, ist es mehr als ein Drittel. Teure Handys haben mehr Speicher, ihre Rechnung steigt also um mehr als diesen Betrag, aber ihr Preis bietet auch viel mehr Spielraum, um das aufzufangen. Der Hersteller eines billigen Handys hat diesen Spielraum nicht, weil er von Anfang an nur einen kleinen Gewinn pro Gerät gemacht hat.
+
+Deshalb ändern die Unternehmen, was sie verkaufen. Einige stellen die billigsten Modelle nicht mehr her, weil sie damit keinen Gewinn mehr machen konnten. Andere sind zu 4G-Handys zurückgekehrt oder haben einfachere Bildschirme und schwächere Kameras verbaut, um Geld zu sparen. Eine schwächere Rupie hat die Lage verschlimmert, da viele Teile in Dollar gekauft werden.
+
+Einige der Handys, die aus der niedrigsten Preisgruppe verschwanden, waren nicht ganz weg. Sie wurden einfach teurer und rückten in die nächste Gruppe auf. Aber das hilft niemandem, der nur ₹7.000 ausgeben kann. Die Menschen behalten ihre alten Handys länger, etwa vier Jahre statt dreieinhalb. Immer mehr kaufen generalüberholte Geräte, also gebrauchte Handys, die repariert und wieder verkauft werden. Deren Verkäufe wuchsen in der ersten Jahreshälfte um 13 Prozent, während die Verkäufe neuer Handys zurückgingen.
+
+Es wäre schön zu glauben, dass Indiens neues Chipwerk in Sanand im Bundesstaat Gujarat das Problem lösen könnte. Es gehört Micron, einem der drei großen Speicherunternehmen. Aber in Sanand werden Chips getestet und verpackt, die in anderen Ländern hergestellt wurden. Wafer werden dort nicht produziert, und genau an Wafern fehlt es der Welt. Anderswo entstehen mehrere neue Fabriken, aber Micron rechnet damit, dass das Angebot 2027 und 2028 durchgehend knapp bleibt.
+
+# Schlussgedanken
+
+Eine Schülerin, die in Nagpur ihr erstes Handy aussucht, und ein Ingenieur, der in Amerika ein Rechenzentrum plant, werden sich nie begegnen. Wahrscheinlich wissen sie nicht einmal, dass sie dasselbe wollen. Aber sie bieten gegeneinander, und nur einer von beiden hat Milliarden von Dollar.
+
+So kann ein Boom an einem Ort zu einem Mangel an einem anderen werden. Wenn ein Preis steigt und sich das Produkt nicht verändert hat, lohnt es sich, eine andere Frage zu stellen. Frag nicht nur, was mit dem Ding passiert, das du kaufen willst. Frag auch, wer sonst noch angefangen hat, das zu wollen, woraus es gemacht ist.

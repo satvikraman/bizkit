@@ -1,0 +1,50 @@
+---
+title: "The Phone That Got Dearer With Age"
+date: 2026-12-20
+subtitle: '"There is never enough of anything to fully satisfy all those who want it." — Thomas Sowell'
+description: "Phones are supposed to get cheaper as they get older. In 2026, one of India's simplest phones did the opposite, and the reason was sitting in data centres far away."
+image: "./title_20261220.png"
+twitter-card: {image: "./title_20261220.png"}
+open-graph: {image: "./title_20261220.png"}
+categories: ["Money & Markets"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Introduction
+
+In October 2025, Samsung was selling a simple phone in India called the Galaxy M07. It had 4GB of RAM and 64GB of storage, and it cost ₹6,999. It was the kind of phone a family might buy for a grandparent, or for a student who needed one for classes.
+
+We all know what usually happens next. A phone gets older, newer models arrive, and the price falls. By July 2026, the same phone with the same memory cost ₹11,399. It had become about 60 percent more expensive by getting older.
+
+It was not the only one. In the first half of 2026, phone prices in India rose by about 16 percent on average, according to the research firm Counterpoint. For phones under ₹10,000, the rise was about 32 percent. Between July and September, sales to shops of phones costing less than 100 dollars, or roughly ₹9,000, fell by 91 percent compared with a year earlier. Nothing about these phones had improved. So what were people suddenly paying for?
+
+# The Most Expensive Thing Inside
+
+A phone is a collection of parts, such as a screen, a battery, a camera and a processor. It also has memory chips, which hold your apps and photos. Few people think about them, because for years they were cheap.
+
+A year ago, the memory in a ₹10,000 phone cost its maker around ₹1,200 to ₹1,500. By September 2026, it cost around ₹5,000. In a low-end phone, memory now makes up more than half the cost of all the parts.
+
+Three companies, Samsung, SK Hynix and Micron, earn almost 90 percent of the world's revenue from this type of memory. They make it on thin round slices of silicon called wafers. A factory can only process a certain number of wafers each month, and a new factory takes years to build.
+
+Now a new customer has arrived with a great deal of money. Artificial intelligence runs in huge data centres, and those need enormous amounts of memory. Some of it is a special, very fast kind. To make the same amount of this special memory, a factory uses about three times as many wafers. So each wafer that goes to an AI data centre is a wafer that cannot become memory for phones.
+
+Economists call this opportunity cost. The real cost of using something is whatever you give up by not using it for something else. If you spend Sunday evening watching a match, the cost is not only the ticket. It is also the homework you did not do. For a memory company, the cost of supplying a phone maker is the money that a data centre would have paid for the same wafer.
+
+# Why the Cheapest Phone Loses
+
+Once there is not enough for everyone, buyers have to compete, and it becomes a kind of auction. Companies building AI data centres are spending billions and can pay more. Phone makers have to match them or go without. In the first three months of 2026 alone, the contract price of ordinary memory almost doubled.
+
+Expensive phones have been hit too. But think about how the same increase feels at two different prices. Suppose memory costs ₹3,500 more. That is about 4 percent of the price of an ₹80,000 phone. For a phone that sells for ₹10,000, it is more than a third. Costly phones carry more memory, so their bill goes up by more than this, but they also have far more room in the price to absorb it. The maker of a cheap phone has no such room, because it was only earning a small profit on each one to begin with.
+
+So companies are changing what they sell. Some have stopped making the cheapest models, because they could no longer earn a profit on them. Others have gone back to 4G phones, or have used simpler screens and weaker cameras to save money. A weaker rupee has made things worse, since many parts are bought in dollars.
+
+Some of the phones that vanished from the lowest price group did not disappear completely. They simply became more expensive and moved up into the next one. But that does not help someone who has only ₹7,000 to spend. People are keeping their old phones for longer, about four years instead of three and a half. More are buying refurbished ones, and those sales grew by 13 percent in the first half of the year while sales of new phones fell.
+
+It would be nice to think that India's new chip plant in Sanand, Gujarat, could fix this. It belongs to Micron, one of the three big memory companies. But Sanand tests and packages chips that are made in other countries. It does not make the wafers, and wafers are what the world is short of. Several new factories are being built elsewhere, but Micron expects supply to stay tight through 2027 and 2028.
+
+# Final Thoughts
+
+A student choosing a first phone in Nagpur and an engineer planning a data centre in America will never meet. They probably do not know that they want the same thing. But they are bidding against each other, and only one of them has billions of dollars.
+
+This is how a boom in one place can become a shortage in another. When a price rises and the product has not changed, it is worth asking a different question. Do not only ask what is happening to the thing you want to buy. Ask who else has started to want what it is made of.
