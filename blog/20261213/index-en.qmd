@@ -1,0 +1,50 @@
+---
+title: "The Shop With Nothing on Its Shelves"
+date: 2026-12-13
+subtitle: '"What stands in the way becomes the way." — Marcus Aurelius'
+description: "In August 1976, a new sports shop in France had to put up notices explaining why it had almost nothing to sell. Fifty years later, it sells more in India than Nike, Adidas or Puma."
+image: "./title_20261213.png"
+twitter-card: {image: "./title_20261213.png"}
+open-graph: {image: "./title_20261213.png"}
+categories: ["Corporate Actions"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Introduction
+
+On 27 July 1976, Michel Leclercq and six colleagues opened a sports shop at the far end of a car park in Englos, a small town in northern France. On the first day it took in 9,999 francs. The team bought a pair of socks from themselves to make it 10,000.
+
+The shop was called Decathlon, and its prices were so low that some suppliers refused to deliver to it. They did not want their products sold that cheaply. By August the shelves were nearly empty, and the shop had to put up notices telling customers why.
+
+Fifty years later, Decathlon India has reported revenue of ₹4,478 crore for the financial year 2025-26. The most recent figures available for Puma and Adidas in India are around ₹3,200 crore each, and Nike's is below ₹1,400 crore. Those companies have famous logos and famous athletes. How did the shop that nobody wanted to supply end up selling more than all of them?
+
+# If Nobody Will Sell You a Bicycle
+
+The young company tried a few tricks to fill its shelves. When one ski brand would not supply it, the team rented a van, drove to Paris and pretended to be a sports club. They bought nearly all of a shop's skis at a discount. Then they told the brand that they were going to advertise those skis at cost price. The brand began delivering three days later.
+
+Bicycles needed a different answer. The big makers did not like Decathlon's thin profit margins, so the cycle manager went to a small manufacturer nearby and asked if it would mind putting a Decathlon sticker on its bikes. The first model came in every size and only one colour, which was grey.
+
+That sticker was the start of something bigger. In 1986, Decathlon set up its own production company and began to design and make its own products. Today it sells its own brands, such as Quechua for hiking and Kipsta for football.
+
+To see why this matters, follow an ordinary shoe. A brand designs it and pays a factory to make it. The brand adds its profit and sells the shoe to a shop. The shop adds its own profit and sells it to you. Each company in the chain has to earn something, so the price rises at every step.
+
+When one company does several of these jobs itself, economists call it vertical integration. Decathlon designs the shoe, organises how it is made, and sells it in its own store. There is no separate brand in the middle that needs its own share. Decathlon can keep that money as profit, or it can give most of it to the customer as a lower price. It has usually chosen the second.
+
+# A Warehouse in Sarjapur
+
+Decathlon was making goods in India in the 1990s, long before it sold any here. When it finally opened in 2009, it was in Sarjapur, on the edge of Bengaluru, and ordinary shoppers could not simply walk in and buy. Indian rules limited foreign companies that wanted to sell directly to the public, so Decathlon began as a wholesaler for clubs, institutions and bulk buyers. The rules were later relaxed for foreign shops that sell a single brand, and in 2013 it opened its doors to everyone.
+
+It found a gap in the market. A beginner who wanted to try badminton or trekking could buy expensive gear from a global brand, or cheap gear that might not last. Decathlon aimed at the space in between, with prices reported to be 30 to 40 percent below its rivals. The company says that more than 70 percent of the items it sells in India are now sourced here, which helps to keep costs down.
+
+Controlling the design has another advantage. In 2003, a Decathlon team began with a simple wish for a tent that pitches itself. It took three years of work and more than 100 prototypes. The result was a tent that you throw in the air and it opens in about two seconds. A shop that only sells other companies' tents can ask for something like that. A shop that designs its own can keep trying until it works.
+
+There is a price for all this. In 2025-26, Decathlon India made a profit of ₹63 crore, which is about ₹1.40 for every ₹100 of sales. A year earlier it had lost ₹65 crore. Doing every job yourself also means paying for every job, including the designers, the stores and the unsold stock. If a product fails, there is no other brand to share the loss.
+
+The comparison with Nike and Adidas also needs some care. The figures come from different years, and Decathlon sells tents and bicycles as well as shoes. If you count only sports clothes and footwear, Puma still leads in India.
+
+# Final Thoughts
+
+Decathlon now wants to reach ₹10,000 crore in India by 2030, and it is trying to win over serious runners as well as beginners. That will be a test of whether low prices can also earn a healthy profit.
+
+But it is worth going back to those empty shelves. The suppliers who refused to deliver were trying to protect their prices. Instead, they gave a small shop a reason to learn how to live without them. The next time you see something that is much cheaper than its rivals, look past the price tag and count the companies that touched it before you did. Sometimes the cheapest product is the one that changed hands the fewest times.

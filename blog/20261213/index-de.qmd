@@ -1,0 +1,50 @@
+---
+title: "Der Laden mit den leeren Regalen"
+date: 2026-12-13
+subtitle: '"Was im Weg steht, wird zum Weg." — Mark Aurel'
+description: "Im August 1976 musste ein neues Sportgeschäft in Frankreich Schilder aufhängen, um zu erklären, warum es fast nichts zu verkaufen hatte. Fünfzig Jahre später verkauft es in Indien mehr als Nike, Adidas oder Puma."
+image: "./title_20261213.png"
+twitter-card: {image: "./title_20261213.png"}
+open-graph: {image: "./title_20261213.png"}
+categories: ["Unternehmensentscheidungen"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Einleitung
+
+Am 27. Juli 1976 eröffneten Michel Leclercq und sechs Kollegen ein Sportgeschäft am hintersten Ende eines Parkplatzes in Englos, einer kleinen Stadt in Nordfrankreich. Am ersten Tag nahm es 9.999 Franc ein. Um auf 10.000 zu kommen, kaufte das Team bei sich selbst ein Paar Socken.
+
+Der Laden hieß Decathlon, und seine Preise waren so niedrig, dass einige Lieferanten sich weigerten, ihn zu beliefern. Sie wollten nicht, dass ihre Produkte so billig verkauft wurden. Schon im August waren die Regale fast leer, und der Laden musste Schilder aufhängen, um den Kunden den Grund zu erklären.
+
+Fünfzig Jahre später meldet Decathlon India für das Geschäftsjahr 2025-26 einen Umsatz von ₹44,78 Milliarden. Die neuesten verfügbaren Zahlen für Puma und Adidas in Indien liegen bei jeweils rund ₹32 Milliarden, und die von Nike liegt unter ₹14 Milliarden. Diese Unternehmen haben berühmte Logos und berühmte Sportler. Wie kam es, dass der Laden, den niemand beliefern wollte, am Ende mehr verkauft als jedes von ihnen?
+
+# Wenn dir niemand ein Fahrrad verkaufen will
+
+Das junge Unternehmen versuchte es mit ein paar Tricks, um seine Regale zu füllen. Als eine Skimarke nicht liefern wollte, mietete das Team einen Transporter, fuhr nach Paris und gab sich als Sportverein aus. Es kaufte in einem Geschäft fast alle Skier mit Rabatt. Dann erzählte es der Marke, dass es diese Skier in der Werbung zum Einkaufspreis anbieten werde. Drei Tage später begann die Marke zu liefern.
+
+Bei Fahrrädern brauchte es eine andere Lösung. Den großen Herstellern gefielen die kleinen Gewinnspannen von Decathlon nicht. Also ging der Leiter der Fahrradabteilung zu einem kleinen Hersteller in der Nähe und fragte, ob er einen Aufkleber von Decathlon auf seine Räder kleben würde. Das erste Modell gab es in jeder Größe, aber nur in einer Farbe, und zwar in Grau.
+
+Dieser Aufkleber war der Anfang von etwas Größerem. 1986 gründete Decathlon eine eigene Produktionsfirma und begann, eigene Produkte zu entwerfen und herzustellen. Heute verkauft es seine eigenen Marken, zum Beispiel Quechua fürs Wandern und Kipsta für Fußball.
+
+Um zu verstehen, warum das wichtig ist, verfolge einmal den Weg eines ganz normalen Schuhs. Eine Marke entwirft ihn und bezahlt eine Fabrik dafür, ihn herzustellen. Die Marke schlägt ihren Gewinn auf und verkauft den Schuh an ein Geschäft. Das Geschäft schlägt seinen eigenen Gewinn auf und verkauft ihn an dich. Jedes Unternehmen in dieser Kette muss etwas verdienen, also steigt der Preis bei jedem Schritt.
+
+Wenn ein Unternehmen mehrere dieser Aufgaben selbst übernimmt, nennen Ökonomen das vertikale Integration. Decathlon entwirft den Schuh, organisiert seine Herstellung und verkauft ihn im eigenen Geschäft. Dazwischen gibt es keine andere Marke, die ihren eigenen Anteil braucht. Decathlon kann dieses Geld als Gewinn behalten oder den größten Teil davon als niedrigeren Preis an die Kunden weitergeben. Meistens hat es sich für das Zweite entschieden.
+
+# Ein Lagerhaus in Sarjapur
+
+Decathlon ließ schon in den 1990er-Jahren Waren in Indien herstellen, lange bevor es dort etwas verkaufte. Als es 2009 endlich ein Geschäft eröffnete, lag es in Sarjapur am Rand von Bengaluru, und normale Kunden konnten nicht einfach hineingehen und einkaufen. Indische Vorschriften schränkten ausländische Unternehmen ein, die direkt an die Öffentlichkeit verkaufen wollten. Deshalb begann Decathlon als Großhändler für Vereine, Einrichtungen und Großabnehmer. Später wurden die Regeln für ausländische Geschäfte gelockert, die nur eine einzige Marke verkaufen, und 2013 öffnete es seine Türen für alle.
+
+Es fand eine Lücke im Markt. Wer als Anfänger Badminton oder Trekking ausprobieren wollte, konnte teure Ausrüstung einer Weltmarke kaufen oder billige Ausrüstung, die vielleicht nicht lange hielt. Decathlon zielte auf den Bereich dazwischen, mit Preisen, die Berichten zufolge 30 bis 40 Prozent unter denen der Konkurrenz lagen. Nach Angaben des Unternehmens stammen inzwischen mehr als 70 Prozent der Artikel, die es in Indien verkauft, aus dem Land selbst, was hilft, die Kosten niedrig zu halten.
+
+Wer das Design selbst in der Hand hat, hat noch einen Vorteil. 2003 begann ein Team von Decathlon mit dem einfachen Wunsch nach einem Zelt, das sich von selbst aufbaut. Es brauchte drei Jahre Arbeit und mehr als 100 Prototypen. Das Ergebnis war ein Zelt, das man in die Luft wirft und das sich in etwa zwei Sekunden öffnet. Ein Laden, der nur die Zelte anderer Unternehmen verkauft, kann um so etwas bitten. Ein Laden, der seine Zelte selbst entwirft, kann es so lange versuchen, bis es klappt.
+
+All das hat seinen Preis. 2025-26 machte Decathlon India einen Gewinn von ₹630 Millionen, das sind etwa ₹1,40 pro ₹100 Umsatz. Ein Jahr zuvor hatte es noch ₹650 Millionen Verlust gemacht. Wer jede Aufgabe selbst übernimmt, muss auch jede Aufgabe selbst bezahlen, von den Designern über die Geschäfte bis zur unverkauften Ware. Wenn ein Produkt scheitert, gibt es keine andere Marke, die den Verlust mitträgt.
+
+Auch beim Vergleich mit Nike und Adidas ist etwas Vorsicht nötig. Die Zahlen stammen aus verschiedenen Jahren, und Decathlon verkauft neben Schuhen auch Zelte und Fahrräder. Zählt man nur Sportkleidung und Schuhe, liegt Puma in Indien immer noch vorn.
+
+# Schlussgedanken
+
+Decathlon will in Indien jetzt bis 2030 auf ₹100 Milliarden kommen, und es versucht, neben Anfängern auch ernsthafte Läufer für sich zu gewinnen. Das wird ein Test dafür, ob man mit niedrigen Preisen auch einen gesunden Gewinn erzielen kann.
+
+Aber es lohnt sich, zu den leeren Regalen zurückzukehren. Die Lieferanten, die nicht liefern wollten, versuchten, ihre Preise zu schützen. Stattdessen gaben sie einem kleinen Laden einen Grund zu lernen, wie man ohne sie auskommt. Wenn du das nächste Mal etwas siehst, das viel billiger ist als die Konkurrenz, dann schau über das Preisschild hinaus und zähle die Unternehmen, die es vor dir in der Hand hatten. Manchmal ist das billigste Produkt dasjenige, das am seltensten den Besitzer gewechselt hat.
