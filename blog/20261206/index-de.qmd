@@ -1,0 +1,48 @@
+---
+title: "Das Krankenhaus, in dem du selbst entscheidest, was du zahlst"
+date: 2026-12-06
+subtitle: '"Ob ein Mensch vertrauenswürdig ist, erfährt man, indem man ihm vertraut." — Ernest Hemingway'
+description: "1976 eröffnete ein pensionierter Arzt in Madurai eine Augenklinik mit 11 Betten. Fünfzig Jahre später ist fast die Hälfte ihrer Operationen und Behandlungen kostenlos oder stark verbilligt, und trotzdem trägt sie sich selbst."
+image: "./title_20261206.png"
+twitter-card: {image: "./title_20261206.png"}
+open-graph: {image: "./title_20261206.png"}
+categories: ["Wirtschaft & Politik"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Einleitung
+
+1976 wurde ein Augenarzt in Madurai 58 Jahre alt und musste aus dem Staatsdienst in den Ruhestand gehen. Eine Krankheit hatte in jungen Jahren seine Finger verkrümmt, aber er hatte sich beigebracht, mit ihnen zu operieren. Die meisten Menschen hätten sich nun ausgeruht. Dr. Govindappa Venkataswamy eröffnete stattdessen ein Krankenhaus.
+
+Es hatte 11 Betten. Um es zu bezahlen, belastete seine Familie das Haus mit einer Hypothek und verkaufte Schmuck. Sein Ziel war es, unnötige Blindheit zu beenden, also jene Blindheit, die eine einfache Operation heilen kann. Viele der Menschen, die diese Operation brauchten, konnten sich nicht einmal die Busfahrt zu ihm leisten.
+
+Fünfzig Jahre später ist das Aravind Eye Hospital zu einem großen Netzwerk in ganz Südindien gewachsen. In dem Jahr, das im März 2026 endete, führte es etwa 800.000 Operationen, Laserbehandlungen und Injektionen durch. Fast die Hälfte davon war kostenlos oder stark verbilligt. Ein Krankenhaus, das so viel verschenkt, müsste eigentlich um Geld betteln. Wie also bezahlt Aravind seine Rechnungen?
+
+# Was man von Burgern lernen kann
+
+Einen Teil seiner Antwort fand der Arzt an einem unerwarteten Ort. Er bewunderte McDonald's. Ihn interessierte nicht das Essen, sondern die Art, wie das Unternehmen dieselbe einfache Sache immer wieder tun konnte, an Tausenden von Orten, schnell und in derselben Qualität. Er fragte sich, warum Augenmedizin nicht genauso funktionieren konnte.
+
+Die häufigste Ursache für Blindheit in Indien ist der Graue Star, eine Trübung der Linse im Auge. Bei der Operation wird die trübe Linse entfernt und durch eine klare künstliche ersetzt. Der Eingriff ist kurz, und die Schritte sind jedes Mal fast gleich.
+
+Bei Aravind sitzt eine Chirurgin zwischen zwei Operationstischen. Während sie an einem Patienten arbeitet, bereiten Pflegekräfte auf dem anderen Tisch schon den nächsten vor. Wenn sie fertig ist, oft nach weniger als zehn Minuten, dreht sie sich einfach um. Sie wartet weder auf einen Patienten noch auf eine Pflegekraft oder ein Instrument. Einer Schätzung zufolge führt eine Chirurgin oder ein Chirurg bei Aravind etwa 2.000 Operationen im Jahr durch, während der Durchschnitt in Indien bei rund 400 liegt.
+
+Das ist wichtig, weil ein Krankenhaus hohe Fixkosten hat. Das Gebäude, die Geräte und die Gehälter kosten ungefähr gleich viel, egal ob an einem Tag zehn oder hundert Menschen behandelt werden. Wenn sich mehr Patienten diese Kosten teilen, wird jede Operation billiger. Ökonomen nennen das Skaleneffekte. Schnell zu arbeiten hieß dabei nicht, schlecht zu arbeiten. Eine Studie ergab, dass die Komplikationsrate bei Aravind etwa halb so hoch war wie im Vereinigten Königreich.
+
+# Wer für die kostenlose Behandlung zahlt
+
+Billiger ist noch nicht kostenlos, und irgendjemand muss die Differenz tragen. Bei Aravind sind es die anderen Patienten. Wer den normalen Preis zahlt, bringt mehr ein, als die eigene Behandlung kostet, und das zusätzliche Geld bezahlt die Behandlung derer, die es nicht können. Das nennt man Quersubventionierung.
+
+Überraschend ist, wie das Krankenhaus entscheidet, wer zahlen soll. Es entscheidet gar nicht. Niemand muss beweisen, dass er arm ist. Die Patienten wählen selbst, ob sie in die kostenpflichtige oder in die kostenlose Abteilung gehen.
+
+Man könnte erwarten, dass alle die kostenlose wählen. Das tun sie nicht, und der Grund ist clever. In beiden Abteilungen operieren dieselben Ärzte, also ist die medizinische Versorgung für diejenigen, die nichts zahlen, nicht schlechter. Was sich ändert, ist der Komfort. Ein kostenlos behandelter Patient erholt sich vielleicht in einem gemeinsamen Saal, während ein zahlender Patient ein Einzelzimmer mit Klimaanlage und einem Bett für einen Angehörigen haben kann. Wer sich den Komfort leisten kann, will ihn meistens auch, und so sortieren sich die Menschen selbst, ohne dass jemand ihr Einkommen prüft.
+
+Einen Kostenpunkt hatte das Krankenhaus anfangs nicht im Griff. Die künstlichen Linsen kamen aus dem Ausland und kosteten zwischen 50 und 100 Dollar pro Stück, viel zu viel für Patienten, die nichts zahlen. Deshalb begann Aravind 1992, eigene herzustellen. Einige dieser Linsen wurden später für nur zwei Dollar verkauft, und heute werden Linsen von Aravind in etwa 160 Ländern verwendet.
+
+Das Modell hat durchaus Grenzen. Es passt zu einer Operation, die häufig, schnell und jedes Mal fast gleich ist. Eine seltene Krankheit, die wochenlange Pflege braucht, lässt sich nicht an zwei Tischen behandeln. Das Modell hängt auch davon ab, dass Menschen, die überall hingehen könnten, sich trotzdem dafür entscheiden, Aravind zu bezahlen. Sie müssen glauben, dass die Versorgung so gut ist wie überall sonst und dass das Zimmer seinen Preis wert ist. Wenn die zahlenden Patienten gehen, verlieren auch die nicht zahlenden ihr Krankenhaus.
+
+# Schlussgedanken
+
+Wir halten Güte und Geschäft oft für Gegensätze. Eine Wohltätigkeitsorganisation verschenkt Dinge, und ein Unternehmen zählt jede Rupie. Aravind tut beides, und jede Hälfte braucht die andere. Die Patienten, die nichts zahlen, helfen, die Operationstische auszulasten, und das macht jede Operation billiger. Die zahlenden Patienten verwandeln diese niedrigen Kosten in Geld für den nächsten Menschen, der keines hat.
+
+Das Ungewöhnlichste daran ist vielleicht das Vertrauen. Das Krankenhaus überlässt die Frage der Bezahlung den Patienten, und genug Menschen entscheiden sich zu zahlen, damit das ganze System funktioniert. Wenn du deinen Preis selbst wählen könntest und niemand das jemals überprüfen würde, was würdest du zahlen?

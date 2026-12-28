@@ -1,0 +1,48 @@
+---
+title: "The Hospital That Lets You Decide What to Pay"
+date: 2026-12-06
+subtitle: '"The way to learn whether a person is trustworthy is to trust him." — Ernest Hemingway'
+description: "In 1976, a retired doctor in Madurai opened an eye hospital with 11 beds. Fifty years later, almost half of its operations and procedures are free or heavily discounted, and it still pays its own way."
+image: "./title_20261206.png"
+twitter-card: {image: "./title_20261206.png"}
+open-graph: {image: "./title_20261206.png"}
+categories: ["Economy & Policy"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Introduction
+
+In 1976, an eye doctor in Madurai reached the age of 58 and had to retire from his government job. Illness had twisted his fingers out of shape when he was young, but he had trained himself to operate with them. Most people would have rested. Dr. Govindappa Venkataswamy opened a hospital instead.
+
+It had 11 beds. To pay for it, his family put a mortgage on the house and sold jewellery. His goal was to end needless blindness, the kind that a simple operation can cure. Many of the people who needed that operation could not even afford the bus fare to reach him.
+
+Fifty years later, the Aravind Eye Hospital has grown into a large network across south India. In the year ending March 2026, it carried out about 8 lakh operations, laser treatments and injections. Almost half of them were free or heavily discounted. A hospital that gives away so much should be begging for money. So how does Aravind pay its bills?
+
+# A Lesson From Burgers
+
+The doctor found part of his answer in an unlikely place. He admired McDonald's. He was not interested in the food, but in the way the company could do the same simple thing again and again, in thousands of places, quickly and to the same standard. He wondered why eye care could not work like that.
+
+The most common cause of blindness in India is cataract, which is a clouding of the lens inside the eye. A surgeon removes the cloudy lens and puts in a clear artificial one. The operation is short, and the steps are nearly the same every time.
+
+At Aravind, a surgeon sits between two operating tables. While she works on one patient, nurses prepare the next patient on the other table. When she finishes, often in less than ten minutes, she simply turns around. She does not wait for a patient, a nurse or a tool. By one estimate, an Aravind surgeon performs about 2,000 operations a year, while the average in India is around 400.
+
+This matters because a hospital has large fixed costs. The building, the machines and the salaries cost about the same whether ten people are treated in a day or a hundred. When more patients share those costs, each operation becomes cheaper. Economists call this economies of scale. Working fast has not meant working badly, either. A study found that Aravind's complication rate was about half of that in the United Kingdom.
+
+# Who Pays for the Free Patient
+
+Cheaper is still not free, and somebody has to cover the difference. At Aravind, it is the other patients. Those who pay the normal price bring in more than their own treatment costs, and the extra money pays for people who cannot. This is called cross-subsidy.
+
+The surprising part is how the hospital decides who should pay. It does not decide at all. Nobody is asked to prove that they are poor. Patients choose for themselves whether to go to the paying section or the free one.
+
+You might expect everyone to choose the free one. They do not, and the reason is clever. The same doctors operate in both sections, so the medical care is not worse for those who pay nothing. What changes is the comfort. A free patient may recover in a shared hall, while a paying patient can have a private room with air conditioning and a bed for a relative. People who can afford the comfort usually want it, so they sort themselves without anyone checking their income.
+
+There was one cost the hospital could not control at first. The artificial lenses came from abroad and cost between 50 and 100 dollars each, which was far too much for free patients. So in 1992, Aravind began making its own. Some of its lenses were later sold for as little as two dollars, and today they are used in about 160 countries.
+
+The model does have limits. It suits an operation that is common, quick and nearly identical each time. A rare disease that needs weeks of care cannot be treated on two tables. It also depends on people who could go anywhere still choosing to pay Aravind. They have to believe that the care is as good as anywhere else, and that the room is worth the price. If the paying patients leave, the free ones lose their hospital too.
+
+# Final Thoughts
+
+We often think of kindness and business as opposites. A charity gives things away, and a company counts every rupee. Aravind does both, and each half needs the other. The free patients help to keep the operating tables busy, which makes every operation cheaper. The paying patients turn that low cost into money for the next person who has none.
+
+Perhaps the most unusual thing about it is the trust. The hospital leaves the question of payment to the patient, and enough people choose to pay for the whole system to work. If you could choose your own price, and nobody would ever check, what would you pay?
