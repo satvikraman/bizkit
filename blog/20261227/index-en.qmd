@@ -1,0 +1,50 @@
+---
+title: "The Cheap Seat Going the Other Way"
+date: 2026-12-27
+subtitle: '"Everything is worth what its purchaser will pay for it." — Publilius Syrus'
+description: "Before Christmas, flying from Bengaluru to Kochi cost about three times as much as flying from Kochi to Bengaluru. The distance, the airline and the kind of seat were all the same."
+image: "./title_20261227.png"
+twitter-card: {image: "./title_20261227.png"}
+open-graph: {image: "./title_20261227.png"}
+categories: ["Money & Markets"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Introduction
+
+Earlier this month, a newspaper in Kerala printed a table of holiday airfares. An IndiGo ticket from Bengaluru to Kochi was listed at ₹14,790 or more. The return fare, from Kochi to Bengaluru, began at ₹4,478.
+
+It is the same airline, the same distance and the same kind of seat. The planes burn about the same amount of fuel in both directions. If a ticket simply paid for the cost of flying you somewhere, the two prices should have been almost equal.
+
+The difference is Christmas. In late December, thousands of people who work in Bengaluru want to go home to Kerala, and very few want to travel the other way. Something similar happens inside a single plane. Two people can sit next to each other, eat the same sandwich, and find out that one of them paid twice as much. How does an airline decide what a seat is worth?
+
+# A Product That Disappears
+
+Imagine a shop that sells shirts. If a shirt is not sold today, it can be sold tomorrow. An airline does not have that choice. When the doors close, every empty seat on that flight becomes worthless. It cannot be kept in a cupboard and sold next week.
+
+At the same time, flying the plane costs nearly the same whether it is full or half empty. The fuel, the crew and the airport fees must be paid anyway. So the airline faces two opposite dangers. If it charges too much, it flies with empty seats. If it sells every seat cheaply, the plane fills up early, and there is nothing left for the person who would have paid far more in the last week.
+
+American Airlines became famous for solving this problem. In the 1980s, a new rival called People Express was attracting passengers with very low fares. American could not afford to make every ticket that cheap. So in January 1985 it offered deep discounts on only some of its seats, and only to people who booked early. The others were kept for travellers who booked late and paid more. People Express had been making a profit, but it was soon losing about 50 million dollars a month. It stopped flying two years later.
+
+Airlines still work this way. The seats on a plane are divided into groups with different prices, even when the seats themselves are identical. When the cheap group is sold out, the next buyer sees a higher price. Computers keep adjusting the groups by comparing how fast a flight is filling with how fast they expected it to fill. This is called dynamic pricing.
+
+# Who Pays More, and Why
+
+A study of flights from the Netherlands, published in September, found that one flight had between 30 and 35 different prices on average while it was on sale. Fares often drifted down at first. Then, from about two months before departure, they climbed sharply.
+
+The reason is that early and late buyers are usually different people. Someone planning a holiday can choose another date, another city or a train. Someone who must reach a wedding on Saturday cannot. The airline does not know your story, but the date on which you book gives it a clue. The fewer choices you have, the more you are likely to pay.
+
+Many people believe in another explanation. They think that a website remembers their searches and raises the price when they come back. The same study looked at more than 14 million bookings and found no sign of this. Previous searches did not change the price. If a fare rises between two visits, it is more likely that somebody else bought the last cheap seat.
+
+This December, supply also played a part. Air India had about 13 percent fewer seats than a year earlier, and SpiceJet had about a third fewer. A ticket from Bengaluru to Thiruvananthapuram, which normally costs around ₹6,000, was selling for up to ₹18,500. For a family of four, that is ₹50,000 extra to spend the holidays at home.
+
+It is easy to see why people call this unfair. A student who wants to see her parents does not feel like a "late buyer". In December 2025, after thousands of cancelled flights, the government put a limit on fares, and removed it in March. New rules that begin on 1 January do not set a permanent limit, but they allow the government to step in during an extraordinary situation. They also make airlines show the full price clearly.
+
+A limit has its own problem, though. It can make a ticket cheaper, but it cannot add a seat to the plane. Most Indian trains keep their fares steady even in the busiest weeks, and they show what happens instead. In the last financial year, more than three crore passengers could not travel because their waiting list tickets were never confirmed. On a plane, the price decides who gets to go. On a train, it is often the person who booked first.
+
+# Final Thoughts
+
+So the fare from Bengaluru to Kochi was never really the cost of the journey. It was a measure of how many people wanted the same thing on the same day. The cheap seat going the other way was the same seat. It was just pointing in a direction that few people needed.
+
+When something is scarce, there is always some way of choosing who gets it. It may be a high price, a long queue, a lottery or a friend in the right office. Each one is unfair to somebody. The next time a price makes you angry, try to imagine what would replace it, and who would be left standing at the gate.

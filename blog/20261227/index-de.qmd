@@ -1,0 +1,50 @@
+---
+title: "Der billige Sitzplatz in die andere Richtung"
+date: 2026-12-27
+subtitle: '"Alles ist so viel wert, wie der Käufer dafür zu zahlen bereit ist." — Publilius Syrus'
+description: "Vor Weihnachten kostete ein Flug von Bengaluru nach Kochi etwa dreimal so viel wie ein Flug von Kochi nach Bengaluru. Die Entfernung, die Fluggesellschaft und die Art des Sitzplatzes waren gleich."
+image: "./title_20261227.png"
+twitter-card: {image: "./title_20261227.png"}
+open-graph: {image: "./title_20261227.png"}
+categories: ["Geld & Märkte"]
+author: "Satvik Raman"
+---
+<p><b>Pageviews:</b> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M247.31 124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57 61.26 162.88 48 128 48S61.43 61.26 36.34 86.35C17.51 105.18 9 124 8.69 124.76a8 8 0 0 0 0 6.5c.35.79 8.82 19.57 27.65 38.4C61.43 194.74 93.12 208 128 208s66.57-13.26 91.66-38.34c18.83-18.83 27.3-37.61 27.65-38.4a8 8 0 0 0 0-6.5M128 168a40 40 0 1 1 40-40a40 40 0 0 1-40 40"/></svg> <span class="waline-pageview-count"></i><p>
+
+# Einleitung
+
+Anfang dieses Monats druckte eine Zeitung in Kerala eine Tabelle mit Flugpreisen für die Feiertage. Ein Ticket von IndiGo von Bengaluru nach Kochi stand dort für ₹14.790 oder mehr. Der Preis für die Gegenrichtung, von Kochi nach Bengaluru, begann bei ₹4.478.
+
+Es ist dieselbe Fluggesellschaft, dieselbe Entfernung und dieselbe Art von Sitzplatz. Die Flugzeuge verbrauchen in beide Richtungen ungefähr gleich viel Treibstoff. Wenn ein Ticket einfach nur die Kosten dafür decken würde, dich irgendwohin zu fliegen, hätten die beiden Preise fast gleich sein müssen.
+
+Der Unterschied ist Weihnachten. Ende Dezember wollen Tausende von Menschen, die in Bengaluru arbeiten, nach Hause nach Kerala, und nur sehr wenige wollen in die andere Richtung reisen. Etwas Ähnliches passiert auch innerhalb eines einzigen Flugzeugs. Zwei Menschen können nebeneinander sitzen, das gleiche Sandwich essen und dann feststellen, dass einer von ihnen doppelt so viel bezahlt hat. Wie entscheidet eine Fluggesellschaft, was ein Sitzplatz wert ist?
+
+# Ein Produkt, das verschwindet
+
+Stell dir einen Laden vor, der Hemden verkauft. Wenn ein Hemd heute nicht verkauft wird, kann es morgen verkauft werden. Eine Fluggesellschaft hat diese Möglichkeit nicht. Sobald sich die Türen schließen, wird jeder leere Sitzplatz auf diesem Flug wertlos. Man kann ihn nicht in einen Schrank legen und nächste Woche verkaufen.
+
+Gleichzeitig kostet der Flug fast dasselbe, egal ob das Flugzeug voll oder halb leer ist. Der Treibstoff, die Besatzung und die Flughafengebühren müssen ohnehin bezahlt werden. Die Fluggesellschaft steht also vor zwei entgegengesetzten Gefahren. Verlangt sie zu viel, fliegt sie mit leeren Plätzen. Verkauft sie jeden Platz billig, ist das Flugzeug früh voll, und für die Person, die in der letzten Woche viel mehr bezahlt hätte, bleibt nichts übrig.
+
+American Airlines wurde dafür berühmt, dieses Problem gelöst zu haben. In den 1980er Jahren lockte ein neuer Konkurrent namens People Express Fluggäste mit sehr niedrigen Preisen an. American konnte es sich nicht leisten, jedes Ticket so billig zu machen. Deshalb bot das Unternehmen im Januar 1985 hohe Rabatte nur auf einen Teil seiner Plätze an, und nur für Menschen, die früh buchten. Die übrigen Plätze blieben für Reisende reserviert, die spät buchten und mehr bezahlten. People Express hatte bis dahin Gewinn gemacht, verlor aber bald etwa 50 Millionen Dollar im Monat. Zwei Jahre später stellte die Gesellschaft den Flugbetrieb ein.
+
+Fluggesellschaften arbeiten noch heute so. Die Sitzplätze in einem Flugzeug werden in Gruppen mit unterschiedlichen Preisen eingeteilt, auch wenn die Plätze selbst völlig gleich sind. Ist die billige Gruppe ausverkauft, sieht der nächste Käufer einen höheren Preis. Computer passen die Gruppen ständig an, indem sie vergleichen, wie schnell sich ein Flug füllt und wie schnell er sich nach ihrer Erwartung füllen sollte. Das nennt man dynamische Preisgestaltung.
+
+# Wer mehr bezahlt, und warum
+
+Eine im September veröffentlichte Studie über Flüge aus den Niederlanden ergab, dass ein Flug im Durchschnitt zwischen 30 und 35 verschiedene Preise hatte, während er zum Verkauf stand. Am Anfang sanken die Preise oft langsam. Ab etwa zwei Monaten vor dem Abflug stiegen sie dann steil an.
+
+Der Grund ist, dass frühe und späte Käufer meistens unterschiedliche Menschen sind. Wer einen Urlaub plant, kann ein anderes Datum, eine andere Stadt oder den Zug wählen. Wer am Samstag unbedingt auf einer Hochzeit sein muss, kann das nicht. Die Fluggesellschaft kennt deine Geschichte nicht, aber das Datum, an dem du buchst, gibt ihr einen Hinweis. Je weniger Auswahl du hast, desto mehr wirst du wahrscheinlich bezahlen.
+
+Viele Menschen glauben an eine andere Erklärung. Sie denken, dass sich eine Website ihre Suchanfragen merkt und den Preis erhöht, wenn sie wiederkommen. Dieselbe Studie untersuchte mehr als 14 Millionen Buchungen und fand keine Anzeichen dafür. Frühere Suchanfragen veränderten den Preis nicht. Wenn ein Flugpreis zwischen zwei Besuchen steigt, ist es wahrscheinlicher, dass jemand anderes den letzten billigen Platz gekauft hat.
+
+In diesem Dezember spielte auch das Angebot eine Rolle. Air India hatte etwa 13 Prozent weniger Sitzplätze als ein Jahr zuvor, und SpiceJet hatte etwa ein Drittel weniger. Ein Ticket von Bengaluru nach Thiruvananthapuram, das normalerweise rund ₹6.000 kostet, wurde für bis zu ₹18.500 verkauft. Für eine vierköpfige Familie sind das ₹50.000 zusätzlich, um die Feiertage zu Hause zu verbringen.
+
+Es ist leicht zu verstehen, warum Menschen das ungerecht nennen. Eine Studentin, die ihre Eltern sehen möchte, fühlt sich nicht wie eine „späte Käuferin“. Im Dezember 2025, nach Tausenden von gestrichenen Flügen, setzte die Regierung eine Obergrenze für Flugpreise fest und hob sie im März wieder auf. Neue Regeln, die am 1. Januar in Kraft treten, legen keine dauerhafte Obergrenze fest, aber sie erlauben der Regierung, in einer außergewöhnlichen Lage einzugreifen. Außerdem verpflichten sie die Fluggesellschaften, den vollen Preis klar anzuzeigen.
+
+Eine Obergrenze hat allerdings ihr eigenes Problem. Sie kann ein Ticket billiger machen, aber sie kann dem Flugzeug keinen Sitzplatz hinzufügen. Die meisten indischen Züge halten ihre Preise selbst in den vollsten Wochen stabil, und sie zeigen, was dann stattdessen passiert. Im letzten Geschäftsjahr konnten mehr als 30 Millionen Fahrgäste nicht reisen, weil ihre Tickets auf der Warteliste nie bestätigt wurden. Im Flugzeug entscheidet der Preis, wer mitkommt. Im Zug ist es oft die Person, die zuerst gebucht hat.
+
+# Schlussgedanken
+
+Der Preis für den Flug von Bengaluru nach Kochi entsprach also nie wirklich den Kosten der Reise. Er war ein Maß dafür, wie viele Menschen am selben Tag dasselbe wollten. Der billige Sitzplatz in die andere Richtung war derselbe Sitzplatz. Er zeigte bloß in eine Richtung, in die nur wenige Menschen mussten.
+
+Wenn etwas knapp ist, gibt es immer irgendeine Art zu entscheiden, wer es bekommt. Das kann ein hoher Preis sein, eine lange Schlange, eine Verlosung oder ein Freund im richtigen Amt. Jede davon ist für irgendjemanden ungerecht. Wenn dich das nächste Mal ein Preis wütend macht, versuch dir vorzustellen, was an seine Stelle treten würde und wer dann am Gate stehen bleiben würde.
